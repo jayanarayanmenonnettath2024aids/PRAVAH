@@ -1,7 +1,7 @@
 # PRAVAH: India's Real-Time Freight Flow Ledger
 
-<!-- After pushing, replace OWNER/REPO with the GitHub path to turn on the badge -->
-[![ci](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+<!-- After pushing, replace jayanarayanmenonnettath2024aids/PRAVAH with the GitHub path to turn on the badge -->
+[![ci](https://github.com/jayanarayanmenonnettath2024aids/PRAVAH/actions/workflows/ci.yml/badge.svg)](https://github.com/jayanarayanmenonnettath2024aids/PRAVAH/actions/workflows/ci.yml)
 [![licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
 
 **NLDSL DigiTwin Grand Challenge 2026 · Freight Transport Model, Sector A (Transport Modelling, Demand Forecasting & Network Optimisation) · Team NOVACORE, Sri Eshwar College of Engineering**
