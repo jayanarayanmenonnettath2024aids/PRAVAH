@@ -1,0 +1,51 @@
+{
+ "coal_despatch_total_mt": 1025.333,
+ "pairs": 141,
+ "pairs_ge_1mt": 62,
+ "rail_chapter27_on_these_pairs_mt": 748.9,
+ "rail_share_of_coal_despatch": 0.7304,
+ "log_corr_pairs_ge_1mt": 0.7912,
+ "cpc_pair_shares": 0.7577,
+ "inter_state_rail_share": 0.869,
+ "inter_state_log_corr_ge_1mt": 0.6969,
+ "intra_state_rail_share": 0.5844,
+ "largest_gaps": [
+  [
+   "CHHATTISGARH",
+   "CHHATTISGARH",
+   124.45,
+   37.61
+  ],
+  [
+   "MADHYA PRADESH",
+   "MADHYA PRADESH",
+   65.92,
+   14.62
+  ],
+  [
+   "MADHYA PRADESH",
+   "UTTAR PRADESH",
+   45.63,
+   12.87
+  ],
+  [
+   "JHARKHAND",
+   "JHARKHAND",
+   54.32,
+   25.03
+  ],
+  [
+   "ODISHA",
+   "TAMIL NADU",
+   27.37,
+   0.23
+  ],
+  [
+   "TELANGANA",
+   "TELANGANA",
+   40.66,
+   21.7
+  ]
+ ],
+ "note": "chapter 27 also holds coke, lignite and petroleum by rail; coal despatch includes road, MGR conveyor and sea"
+}

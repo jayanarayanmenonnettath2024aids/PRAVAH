@@ -1,0 +1,89 @@
+{
+ "per_seed": [
+  {
+   "scratch": {
+    "cpc_district_od": 0.14,
+    "coal": 0.1855
+   },
+   "pretrained": {
+    "cpc_district_od": 0.1082,
+    "coal": 0.1284
+   },
+   "mixture": {
+    "cpc_district_od": 0.1783,
+    "coal": 0.1825
+   }
+  },
+  {
+   "scratch": {
+    "cpc_district_od": 0.0915,
+    "coal": 0.0858
+   },
+   "pretrained": {
+    "cpc_district_od": 0.0584,
+    "coal": 0.0563
+   },
+   "mixture": {
+    "cpc_district_od": 0.1812,
+    "coal": 0.1846
+   }
+  },
+  {
+   "scratch": {
+    "cpc_district_od": 0.1363,
+    "coal": 0.1384
+   },
+   "pretrained": {
+    "cpc_district_od": 0.0847,
+    "coal": 0.105
+   },
+   "mixture": {
+    "cpc_district_od": 0.1736,
+    "coal": 0.1783
+   }
+  },
+  {
+   "scratch": {
+    "cpc_district_od": 0.1214,
+    "coal": 0.1202
+   },
+   "pretrained": {
+    "cpc_district_od": 0.1021,
+    "coal": 0.1048
+   },
+   "mixture": {
+    "cpc_district_od": 0.1763,
+    "coal": 0.1757
+   }
+  },
+  {
+   "scratch": {
+    "cpc_district_od": 0.1316,
+    "coal": 0.1196
+   },
+   "pretrained": {
+    "cpc_district_od": 0.1006,
+    "coal": 0.1249
+   },
+   "mixture": {
+    "cpc_district_od": 0.1815,
+    "coal": 0.1875
+   }
+  }
+ ],
+ "note": "synthetic worlds train only; every score is on real held-out states (ADR-0015)",
+ "pretrained_minus_mixture": [
+  -0.0701,
+  -0.1228,
+  -0.0889,
+  -0.0742,
+  -0.0809
+ ],
+ "pretrained_minus_scratch": [
+  -0.0318,
+  -0.0331,
+  -0.0516,
+  -0.0193,
+  -0.031
+ ]
+}

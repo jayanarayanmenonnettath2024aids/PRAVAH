@@ -1,0 +1,66 @@
+{
+  "inputs": {
+    "2021-22": {
+      "total_tonnes": 1367848025.4000006,
+      "max_pair_gap_t": 1.0132789611816406e-06,
+      "pairs": 532
+    },
+    "2022-23": {
+      "total_tonnes": 1465929160.599999,
+      "max_pair_gap_t": 1.1846423149108887e-06,
+      "pairs": 551
+    },
+    "2023-24": {
+      "total_tonnes": 1543190530.9000003,
+      "max_pair_gap_t": 8.642673492431641e-07,
+      "pairs": 542
+    },
+    "2024-25": {
+      "total_tonnes": 1574990091.1,
+      "max_pair_gap_t": 4.470348358154297e-07,
+      "pairs": 528
+    }
+  },
+  "results": [
+    {
+      "fy": "2022-23",
+      "prior": "2021-22",
+      "interstate_Mt": 1009.0271271000004,
+      "persistence": 0.8748159198514038,
+      "margins_only": 0.8258504110272338,
+      "historical_ipf": 0.9472245491836515,
+      "new_volume_share": 0.005424806779706644,
+      "new_cell_recovered_fraction": 0.42685936775265604,
+      "vanished_prior_Mt": 3.1670065,
+      "iterations": 331,
+      "margin_error": 9.860747924907481e-08
+    },
+    {
+      "fy": "2023-24",
+      "prior": "2022-23",
+      "interstate_Mt": 1037.7323336000004,
+      "persistence": 0.8889960436179943,
+      "margins_only": 0.8260929839909422,
+      "historical_ipf": 0.9551681800554579,
+      "new_volume_share": 0.003199082742737042,
+      "new_cell_recovered_fraction": 0.38923847301327563,
+      "vanished_prior_Mt": 5.4623278,
+      "iterations": 361,
+      "margin_error": 9.948817115226342e-08
+    },
+    {
+      "fy": "2024-25",
+      "prior": "2023-24",
+      "interstate_Mt": 1049.5317432000004,
+      "persistence": 0.900306274365139,
+      "margins_only": 0.8326119893013034,
+      "historical_ipf": 0.9509110459723293,
+      "new_volume_share": 0.0035087331315697538,
+      "new_cell_recovered_fraction": 0.49220347230232037,
+      "vanished_prior_Mt": 3.2924866999999995,
+      "iterations": 728,
+      "margin_error": 9.983810717579809e-08
+    }
+  ],
+  "scope": "Interstate rail tonnes. Only persistence is unconditional. IPF uses target-year state-pair and state-by-chapter controls."
+}

@@ -1,0 +1,65 @@
+{
+ "note": "FY 2023-24; state-centroid crossing rule (10% + 40 km); 70/30 plaza split; volume consistency check only",
+ "results": [
+  {
+   "vehicle_class": "heavy",
+   "flows": "published_DGCIS",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": -0.03944852026137088,
+   "cpc_test": 0.2011179363892267,
+   "state_logcorr_test": 0.2537709434149744,
+   "share_through": 0.15868589368078145
+  },
+  {
+   "vehicle_class": "heavy",
+   "flows": "gravity_same_totals",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": -0.04158413897430656,
+   "cpc_test": 0.20058812584859,
+   "state_logcorr_test": 0.25266620893461583,
+   "share_through": 0.15294068767070415
+  },
+  {
+   "vehicle_class": "heavy",
+   "flows": "independence_same_totals",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": -0.04401951354265788,
+   "cpc_test": 0.2034712299283016,
+   "state_logcorr_test": 0.26331901455342027,
+   "share_through": 0.18029464357811698
+  },
+  {
+   "vehicle_class": "two_axle",
+   "flows": "published_DGCIS",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": 0.08731588285761281,
+   "cpc_test": 0.2418385136830099,
+   "state_logcorr_test": 0.29517063795119025,
+   "share_through": 0.15808110745587964
+  },
+  {
+   "vehicle_class": "two_axle",
+   "flows": "gravity_same_totals",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": 0.0830745435640883,
+   "cpc_test": 0.24017684190722577,
+   "state_logcorr_test": 0.29038716836636375,
+   "share_through": 0.13975889032388836
+  },
+  {
+   "vehicle_class": "two_axle",
+   "flows": "independence_same_totals",
+   "plazas": 594,
+   "test_plazas": 159,
+   "logcorr_test": 0.07687506888108127,
+   "cpc_test": 0.24336719344487756,
+   "state_logcorr_test": 0.2965404288308342,
+   "share_through": 0.16292922723847283
+  }
+ ]
+}

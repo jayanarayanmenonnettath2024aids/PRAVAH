@@ -1,0 +1,38 @@
+{
+  "plazas": 541,
+  "states": 23,
+  "splits": 20,
+  "scope": "Exploratory state holdouts, same fiscal year. Nearby uses peak routed value within 2 km of edge midpoints.",
+  "results": {
+    "mean": {
+      "cpc": 0.61911,
+      "wape": 0.76591,
+      "median_gain_vs_mean": 0.0,
+      "wins_vs_mean": 0
+    },
+    "nearby": {
+      "cpc": 0.64673,
+      "wape": 0.72264,
+      "median_gain_vs_mean": 0.02212,
+      "wins_vs_mean": 18
+    },
+    "nearby_class": {
+      "cpc": 0.66567,
+      "wape": 0.69451,
+      "median_gain_vs_mean": 0.03701,
+      "wins_vs_mean": 20
+    },
+    "road_class": {
+      "cpc": 0.63694,
+      "wape": 0.72696,
+      "median_gain_vs_mean": 0.01749,
+      "wins_vs_mean": 20
+    },
+    "routed": {
+      "cpc": 0.63475,
+      "wape": 0.74592,
+      "median_gain_vs_mean": 0.01145,
+      "wins_vs_mean": 18
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "tabpfn": {
+  "cpc_district_od": 0.104,
+  "cpc_district_origin_totals": 0.498,
+  "cpc_district_dest_totals": 0.6257,
+  "cpc_by_group": {
+   "fuels_coal": 0.1108,
+   "stone_cement": 0.1151,
+   "ores": 0.0617,
+   "containers": 0.0251,
+   "fertilizers": 0.1481,
+   "cereals": 0.2232,
+   "steel": 0.0433,
+   "other": 0.0298
+  }
+ },
+ "mixture": {
+  "cpc_district_od": 0.1232,
+  "cpc_district_origin_totals": 0.5038,
+  "cpc_district_dest_totals": 0.6077,
+  "cpc_by_group": {
+   "fuels_coal": 0.1393,
+   "stone_cement": 0.1179,
+   "ores": 0.0716,
+   "containers": 0.0479,
+   "fertilizers": 0.198,
+   "cereals": 0.1968,
+   "steel": 0.0625,
+   "other": 0.0272
+  }
+ }
+}

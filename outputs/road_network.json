@@ -1,0 +1,18 @@
+{
+ "pbf": "india-261210.osm.pbf",
+ "ways_kept": 307889,
+ "vertices": 334977,
+ "edges": 386367,
+ "network_km": 368800,
+ "km_by_class": {
+  "motorway": 16300,
+  "trunk": 185317,
+  "primary": 167184
+ },
+ "snap_km_median": 3.82,
+ "snap_km_max": 1452.1,
+ "circuity_median": 1.291,
+ "unreachable_pairs": 0,
+ "read_s": 40,
+ "total_s": 87
+}

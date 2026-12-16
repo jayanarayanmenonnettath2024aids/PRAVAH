@@ -1,0 +1,41 @@
+[project]
+name = "pravah"
+version = "0.1.0"
+description = "PRAVAH freight flow reconstruction and scenario validation"
+readme = "README.md"
+authors = [
+    { name = "Jayanarayan Menon Nettath" },
+    { name = "Rahul R" },
+    { name = "Naren Krishna Perumal A" },
+    { name = "Jeyandan A" },
+    { name = "Jeevanandh B" },
+    { name = "Jee", email = "147738322+Jee8825@users.noreply.github.com" },
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chronos-forecasting>=3.0.0",
+    "duckdb>=2.0.1",
+    "h3>=4.5.1",
+    "jax>=0.12.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "osmium>=4.4.0",
+    "pandas>=3.1.2",
+    "pdfplumber>=0.11.11",
+    "pyarrow>=26.0.1",
+    "rapidfuzz>=3.14.7",
+    "scikit-learn<1.10",
+    "scipy>=1.18.1",
+    "tabpfn>=10.3.0",
+    "torch>=2.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

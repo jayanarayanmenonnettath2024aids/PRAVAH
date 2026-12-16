@@ -1,0 +1,37 @@
+{
+ "note": "D5 v0: per-world JAX fit of district mass adjustments to 70% of plazas; truth routes 1%+3km, estimator routes 2%+5km; plaza noise sd 0.15; covariate sd 0.6",
+ "steps": 100,
+ "lam": 0.05,
+ "lr": 0.02,
+ "plazas": 882,
+ "summary": {
+  "seed": {
+   "D2_baseline": 0.0,
+   "D5d_deterrence_only": 0.0
+  },
+  "cpc_cell_all": {
+   "D2_baseline": 0.6395,
+   "D5d_deterrence_only": 0.6049
+  },
+  "cpc_cell_inter": {
+   "D2_baseline": 0.6468,
+   "D5d_deterrence_only": 0.592
+  },
+  "cpc_pair_all": {
+   "D2_baseline": 0.7738,
+   "D5d_deterrence_only": 0.7506
+  },
+  "cpc_cell_intra": {
+   "D2_baseline": 0.6391,
+   "D5d_deterrence_only": 0.6295
+  },
+  "test_plaza_logrmse": {
+   "D2_baseline": 0.3803,
+   "D5d_deterrence_only": 0.3606
+  },
+  "test_plaza_cpc": {
+   "D2_baseline": 0.7903,
+   "D5d_deterrence_only": 0.796
+  }
+ }
+}

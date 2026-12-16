@@ -1,0 +1,169 @@
+{
+ "note": "v0 synthetic known-truth test; one mode, synthetic masses, covariate noise sd 0.3 (log), margin noise sd 0.05",
+ "districts": 735,
+ "states": 36,
+ "commodities": 20,
+ "seeds_per_family": 1,
+ "by_family": [
+  {
+   "estimator": "D0_share",
+   "family": "exp",
+   "cpc_cell_all": 0.711,
+   "cpc_cell_inter": 0.695,
+   "cpc_pair_inter": 0.785,
+   "cpc_cell_intra": 0.753
+  },
+  {
+   "estimator": "D0_share",
+   "family": "power",
+   "cpc_cell_all": 0.629,
+   "cpc_cell_inter": 0.704,
+   "cpc_pair_inter": 0.768,
+   "cpc_cell_intra": 0.567
+  },
+  {
+   "estimator": "D0_share",
+   "family": "spline",
+   "cpc_cell_all": 0.697,
+   "cpc_cell_inter": 0.733,
+   "cpc_pair_inter": 0.81,
+   "cpc_cell_intra": 0.647
+  },
+  {
+   "estimator": "D0_share",
+   "family": "tanner",
+   "cpc_cell_all": 0.745,
+   "cpc_cell_inter": 0.738,
+   "cpc_pair_inter": 0.832,
+   "cpc_cell_intra": 0.782
+  },
+  {
+   "estimator": "D1_grav400",
+   "family": "exp",
+   "cpc_cell_all": 0.771,
+   "cpc_cell_inter": 0.753,
+   "cpc_pair_inter": 0.892,
+   "cpc_cell_intra": 0.815
+  },
+  {
+   "estimator": "D1_grav400",
+   "family": "power",
+   "cpc_cell_all": 0.685,
+   "cpc_cell_inter": 0.736,
+   "cpc_pair_inter": 0.807,
+   "cpc_cell_intra": 0.643
+  },
+  {
+   "estimator": "D1_grav400",
+   "family": "spline",
+   "cpc_cell_all": 0.742,
+   "cpc_cell_inter": 0.749,
+   "cpc_pair_inter": 0.832,
+   "cpc_cell_intra": 0.732
+  },
+  {
+   "estimator": "D1_grav400",
+   "family": "tanner",
+   "cpc_cell_all": 0.757,
+   "cpc_cell_inter": 0.762,
+   "cpc_pair_inter": 0.883,
+   "cpc_cell_intra": 0.732
+  },
+  {
+   "estimator": "D2_grav_calib",
+   "family": "exp",
+   "cpc_cell_all": 0.77,
+   "cpc_cell_inter": 0.753,
+   "cpc_pair_inter": 0.891,
+   "cpc_cell_intra": 0.812
+  },
+  {
+   "estimator": "D2_grav_calib",
+   "family": "power",
+   "cpc_cell_all": 0.681,
+   "cpc_cell_inter": 0.737,
+   "cpc_pair_inter": 0.809,
+   "cpc_cell_intra": 0.635
+  },
+  {
+   "estimator": "D2_grav_calib",
+   "family": "spline",
+   "cpc_cell_all": 0.729,
+   "cpc_cell_inter": 0.757,
+   "cpc_pair_inter": 0.843,
+   "cpc_cell_intra": 0.69
+  },
+  {
+   "estimator": "D2_grav_calib",
+   "family": "tanner",
+   "cpc_cell_all": 0.763,
+   "cpc_cell_inter": 0.767,
+   "cpc_pair_inter": 0.892,
+   "cpc_cell_intra": 0.74
+  },
+  {
+   "estimator": "D3_oracle_shape",
+   "family": "exp",
+   "cpc_cell_all": 0.828,
+   "cpc_cell_inter": 0.831,
+   "cpc_pair_inter": 0.91,
+   "cpc_cell_intra": 0.822
+  },
+  {
+   "estimator": "D3_oracle_shape",
+   "family": "power",
+   "cpc_cell_all": 0.762,
+   "cpc_cell_inter": 0.779,
+   "cpc_pair_inter": 0.856,
+   "cpc_cell_intra": 0.748
+  },
+  {
+   "estimator": "D3_oracle_shape",
+   "family": "spline",
+   "cpc_cell_all": 0.816,
+   "cpc_cell_inter": 0.82,
+   "cpc_pair_inter": 0.901,
+   "cpc_cell_intra": 0.811
+  },
+  {
+   "estimator": "D3_oracle_shape",
+   "family": "tanner",
+   "cpc_cell_all": 0.83,
+   "cpc_cell_inter": 0.832,
+   "cpc_pair_inter": 0.913,
+   "cpc_cell_intra": 0.821
+  },
+  {
+   "estimator": "D4_oracle_mass",
+   "family": "exp",
+   "cpc_cell_all": 0.834,
+   "cpc_cell_inter": 0.808,
+   "cpc_pair_inter": 0.915,
+   "cpc_cell_intra": 0.897
+  },
+  {
+   "estimator": "D4_oracle_mass",
+   "family": "power",
+   "cpc_cell_all": 0.713,
+   "cpc_cell_inter": 0.785,
+   "cpc_pair_inter": 0.825,
+   "cpc_cell_intra": 0.653
+  },
+  {
+   "estimator": "D4_oracle_mass",
+   "family": "spline",
+   "cpc_cell_all": 0.772,
+   "cpc_cell_inter": 0.81,
+   "cpc_pair_inter": 0.861,
+   "cpc_cell_intra": 0.72
+  },
+  {
+   "estimator": "D4_oracle_mass",
+   "family": "tanner",
+   "cpc_cell_all": 0.828,
+   "cpc_cell_inter": 0.835,
+   "cpc_pair_inter": 0.918,
+   "cpc_cell_intra": 0.791
+  }
+ ]
+}

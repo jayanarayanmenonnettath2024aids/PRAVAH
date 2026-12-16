@@ -1,0 +1,11 @@
+{
+  "plazas_in_panel": 1360,
+  "netc_master_plazas": 2069,
+  "netc_master_with_coords": 1455,
+  "osm_named_booths": 291,
+  "geocoded_netc": 855,
+  "geocoded_osm": 27,
+  "plaza_share_geocoded": 0.649,
+  "truck_txn_share_geocoded": 0.716,
+  "toll_amount_share_geocoded": 0.726
+}

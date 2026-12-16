@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use PRAVAH, please cite it as below."
+title: "PRAVAH: India's Real-Time Freight Flow Ledger"
+abstract: "Audits and reconciles e-way bill, FASTag, rail, port and coal data into a state x state x commodity x mode freight ledger, with held-out validation, district ranges and scenario-versus-reference analysis."
+type: software
+license: Apache-2.0
+version: 0.1.0
+date-released: 2026-12-16
+authors:
+  - given-names: Jayanarayan
+    family-names: Menon Nettath
+    affiliation: "Sri Eshwar College of Engineering"
+  - given-names: Rahul
+    family-names: R
+    affiliation: "Sri Eshwar College of Engineering"
+  - given-names: Naren Krishna Perumal
+    family-names: A
+    affiliation: "Sri Eshwar College of Engineering"
+  - given-names: Jeyandan
+    family-names: A
+    affiliation: "Sri Eshwar College of Engineering"
+  - given-names: Jeevanandh
+    family-names: B
+    affiliation: "Sri Eshwar College of Engineering"
+keywords: [freight, origin-destination, India, e-way bill, FASTag, transport modelling]

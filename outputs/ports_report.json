@@ -1,0 +1,53 @@
+{
+ "major_total_mt": 854.92,
+ "book_major_total_mt": 854.86,
+ "ports": 40,
+ "placed_in_district": 40,
+ "total_mt": 1503.6,
+ "coal_unloaded_mt": 261.6,
+ "coal_loaded_mt": 59.4,
+ "ore_loaded_mt": 58.5,
+ "unplaced": [],
+ "top_coal_unloading": [
+  [
+   "Krishnapatnam",
+   "Sri Potti Sriramulu Nellore|Andhra Pradesh",
+   39905.0
+  ],
+  [
+   "Mundra",
+   "Kachchh|Gujarat",
+   31593.0
+  ],
+  [
+   "Ennur",
+   "Thiruvallur|Tamil Nadu",
+   25538.0
+  ],
+  [
+   "Dhamra",
+   "Bhadrak|Odisha",
+   20652.0
+  ],
+  [
+   "Kandla",
+   "Kachchh|Gujarat",
+   17706.0
+  ],
+  [
+   "Gangavaram",
+   "Visakhapatnam|Andhra Pradesh",
+   11885.0
+  ],
+  [
+   "Magdalla",
+   "Surat|Gujarat",
+   11526.0
+  ],
+  [
+   "Paradip",
+   "Jagatsinghapur|Odisha",
+   10801.0
+  ]
+ ]
+}

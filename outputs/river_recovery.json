@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "limits": "E5 uses target-derived chapter distances. Noise experiment excludes nonconvergent draws.",
+    "data": "DGCI&S Inter/Intra-State Movements of Goods on ITCHS Chapter by River, 2024-25, Table XIII (tonnes)",
+    "states_list": [
+      "ANDHRA PRADESH",
+      "ASSAM",
+      "BIHAR",
+      "GOA",
+      "GUJARAT",
+      "JHARKHAND",
+      "KARNATAKA",
+      "KERALA",
+      "MAHARASHTRA",
+      "ODISHA",
+      "PUDUCHERRY",
+      "TAMIL NADU",
+      "UTTAR PRADESH",
+      "WEST BENGAL"
+    ],
+    "states": 14,
+    "chapters": 28,
+    "interstate_tonnes_Mt": 28.6,
+    "nonzero_interstate_cells": 48,
+    "cells": 5096,
+    "beta_aggregate_per_km": 1e-06,
+    "mean_TL_km": 1236.7,
+    "distance": "great-circle x 1.3 between geoBoundaries ADM1 centroids",
+    "runtime_s": 1.8
+  },
+  "results": {
+    "E0 pair-total x origin-mix": {
+      "CPC": 0.7868,
+      "misallocated_%": 21.32,
+      "SRMSE": 10.335,
+      "logR2_nonzero": 0.523
+    },
+    "E1 gravity (O_k,I_k) + aggregate TLD": {
+      "CPC": 0.6462,
+      "misallocated_%": 35.38,
+      "SRMSE": 16.867,
+      "logR2_nonzero": 0.411
+    },
+    "E2 gravity (O_k,I_k) + commodity TLD": {
+      "CPC": 0.6984,
+      "misallocated_%": 30.16,
+      "SRMSE": 16.681,
+      "logR2_nonzero": 0.698
+    },
+    "E3 3-D Furness, uniform seed": {
+      "CPC": 1.0,
+      "misallocated_%": 0.0,
+      "SRMSE": 0.0,
+      "logR2_nonzero": 1.0,
+      "ipf": {
+        "iterations": 2000,
+        "margin_error": 2.1906398834820015e-05
+      }
+    },
+    "E4 3-D Furness, gravity seed (agg TLD)": {
+      "CPC": 1.0,
+      "misallocated_%": 0.0,
+      "SRMSE": 0.0,
+      "logR2_nonzero": 1.0,
+      "ipf": {
+        "iterations": 2000,
+        "margin_error": 2.1881950539049943e-05
+      }
+    },
+    "E5 3-D Furness, gravity seed (commodity TLD)": {
+      "CPC": 1.0,
+      "misallocated_%": 0.0,
+      "SRMSE": 0.0,
+      "logR2_nonzero": 1.0,
+      "ipf": {
+        "iterations": 2000,
+        "margin_error": 1.94912135483028e-05
+      }
+    },
+    "E4 with 20% noise on pair totals (20 draws)": {
+      "converged_draws": 0,
+      "excluded_draws": 20,
+      "CPC_mean": null,
+      "CPC_p5": null,
+      "CPC_p95": null
+    }
+  }
+}

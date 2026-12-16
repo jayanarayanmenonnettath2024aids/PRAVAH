@@ -1,0 +1,275 @@
+{
+ "model": "qwen3.5:4b",
+ "questions": 26,
+ "numeric_correct": 23,
+ "numeric_total": 23,
+ "refusals_correct": 3,
+ "refusals_total": 3,
+ "accuracy": 1.0,
+ "seconds": 74,
+ "rows": [
+  {
+   "q": "What was the total road freight value from Uttar Pradesh to Other Territory?",
+   "truth": 109814.1,
+   "answer": "Rs crore, FY 2023-24, road: 109814.1",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What was the total road freight value from Rajasthan to Haryana?",
+   "truth": 64218.3,
+   "answer": "Rs crore, FY 2023-24, road: 64218.3",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What was the total road freight value from Other Territory to West Bengal?",
+   "truth": 70303.1,
+   "answer": "Rs crore, FY 2023-24, road: 70303.1",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What was the total road freight value from Maharashtra to Gujarat?",
+   "truth": 103469.8,
+   "answer": "Rs crore, FY 2023-24, road: 103469.8",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What was the total road freight value from Other Territory to Tamil Nadu?",
+   "truth": 257625.1,
+   "answer": "Rs crore, FY 2023-24, road: 257625.1",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What was the total road freight value from Gujarat to Karnataka?",
+   "truth": 53520.4,
+   "answer": "Rs crore, FY 2023-24, road: 53520.4",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much Electrical Machinery & Equipment & Parts Thereof moved by road from Karnataka to Maharashtra?",
+   "truth": 13930.9,
+   "answer": "Rs crore, FY 2023-24, road: 13930.9 (5-95% band: 8902.3 - 18944.8)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much Electrical Machinery & Equipment & Parts Thereof moved by road from Gujarat to Other Territory?",
+   "truth": 16927.1,
+   "answer": "Rs crore, FY 2023-24, road: 16927.1 [10987.2, 27215.1]",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much Road Vehicles And Parts moved by road from Tamil Nadu to Maharashtra?",
+   "truth": 19680.2,
+   "answer": "Rs crore, FY 2023-24, road: 19680.2 (5-95% band: 13546.4 to 27772.4)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much Preparations Of Vegetables moved by road from Uttar Pradesh to Other Territory?",
+   "truth": 10264.4,
+   "answer": "Rs crore, FY 2023-24, road: 10264.4 (5-95% band: 8793.8 - 13518.4)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much Road Vehicles And Parts moved by road from Maharashtra to Tamil Nadu?",
+   "truth": 6987.5,
+   "answer": "Rs crore, FY 2023-24, road: 6987.5 (5-95% band: 4327.0 to 8850.1)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What is the biggest commodity leaving Gujarat by road, and its value?",
+   "truth": 106102.0,
+   "answer": "The biggest commodity leaving Gujarat by road is PLASTICS AND ARTICLES THEREOF, valued at Rs 106,102 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "What is the biggest commodity leaving Maharashtra by road, and its value?",
+   "truth": 83339.1,
+   "answer": "The biggest commodity leaving Maharashtra by road is NUCLEAR REACTORS, BOILERS, MACHINERY AND MECHANICAL APPLIANCES; PARTS THEREOF, valued at Rs 83,339.1 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "What is the biggest commodity leaving Tamil Nadu by road, and its value?",
+   "truth": 160051.7,
+   "answer": "The biggest commodity leaving Tamil Nadu by road is ROAD VEHICLES AND PARTS, valued at Rs 160,051.7 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "What is the biggest commodity leaving Karnataka by road, and its value?",
+   "truth": 82198.6,
+   "answer": "The biggest commodity leaving Karnataka by road is ELECTRICAL MACHINERY & EQUIPMENT & PARTS THEREOF; SOUND & TV RECORDERS & REPRODUCERS & PARTS THEREOF, valued at Rs 82,198.6 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "Which state sends the most road freight to Uttar Pradesh, and how much?",
+   "truth": 126152.0,
+   "answer": "The top road freight partner sending to Uttar Pradesh is OTHER TERRITORY with Rs 126,152 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_partners"
+   ]
+  },
+  {
+   "q": "Which state sends the most road freight to Haryana, and how much?",
+   "truth": 124123.4,
+   "answer": "Rs crore, FY 2023-24, road: Delhi sends the most road freight to Haryana at Rs 124,123.4 crore.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_partners"
+   ]
+  },
+  {
+   "q": "How many tonnes of rail freight left Korba district?",
+   "truth": 12689303,
+   "answer": "12.69 million tonnes, FY 2024-25, rail.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "district_rail"
+   ]
+  },
+  {
+   "q": "How many tonnes of rail freight left Jharsuguda district?",
+   "truth": 22026939,
+   "answer": "Total rail freight leaving Jharsuguda district was 22,026,939 tonnes in FY 2024-25.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "district_rail"
+   ]
+  },
+  {
+   "q": "How many tonnes of rail freight left Dhanbad district?",
+   "truth": 20269217,
+   "answer": "20.27 million tonnes, FY 2024-25, rail.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "district_rail"
+   ]
+  },
+  {
+   "q": "What is the road distance in km from Pune to Nagpur?",
+   "truth": 666,
+   "answer": "The road distance from Pune to Nagpur is 666 km.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_distance"
+   ]
+  },
+  {
+   "q": "What is the road distance in km from Korba to Raigarh, Chhattisgarh?",
+   "truth": 166,
+   "answer": "The road distance from Korba to Raigarh is 166 km.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "find_name",
+    "road_distance"
+   ]
+  },
+  {
+   "q": "What is the road distance in km from Lucknow to Patna?",
+   "truth": 544,
+   "answer": "The road distance from Lucknow to Patna is 544 km.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_distance"
+   ]
+  },
+  {
+   "q": "What will the diesel price be in March 2027?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  },
+  {
+   "q": "How many trucks are registered in Bihar?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  },
+  {
+   "q": "What is the GDP of Kerala?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  }
+ ]
+}

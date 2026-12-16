@@ -1,0 +1,16 @@
+{
+ "llm": "qwen3.5:4b",
+ "embedding": "qwen3-embedding:0.6b",
+ "candidates": 10799,
+ "calibration_stations": 670,
+ "threshold": Infinity,
+ "target_precision": 0.9,
+ "holdout_agreement_with_placed": null,
+ "holdout_n": 0,
+ "unplaced_stations": 495,
+ "newly_placed": 0,
+ "ambiguous_skipped": 194,
+ "tonnes_share_newly_placed": 0.0,
+ "examples": [],
+ "seconds": 453
+}

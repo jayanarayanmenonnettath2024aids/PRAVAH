@@ -1,0 +1,101 @@
+seed,model,states,test,cpc,wape
+0,mean,Tamil Nadu|Delhi|Uttar Pradesh|Karnataka|Kerala|Bihar|Uttarakhand,173,0.6792759531198029,0.6572439365075646
+0,road_class,Tamil Nadu|Delhi|Uttar Pradesh|Karnataka|Kerala|Bihar|Uttarakhand,173,0.6947614136816347,0.6430383424868694
+0,routed,Tamil Nadu|Delhi|Uttar Pradesh|Karnataka|Kerala|Bihar|Uttarakhand,173,0.6926236011304767,0.6374777764985147
+0,nearby,Tamil Nadu|Delhi|Uttar Pradesh|Karnataka|Kerala|Bihar|Uttarakhand,173,0.7198492337956237,0.5817783247784629
+0,nearby_class,Tamil Nadu|Delhi|Uttar Pradesh|Karnataka|Kerala|Bihar|Uttarakhand,173,0.7281710388895067,0.5855104984522699
+1,mean,Assam|Madhya Pradesh|Uttarakhand|Punjab|Himachal Pradesh|Uttar Pradesh|West Bengal,154,0.6111510732772584,0.8510293687284671
+1,road_class,Assam|Madhya Pradesh|Uttarakhand|Punjab|Himachal Pradesh|Uttar Pradesh|West Bengal,154,0.6251016349689129,0.8156303515896691
+1,routed,Assam|Madhya Pradesh|Uttarakhand|Punjab|Himachal Pradesh|Uttar Pradesh|West Bengal,154,0.6146835181476318,0.8195637569638559
+1,nearby,Assam|Madhya Pradesh|Uttarakhand|Punjab|Himachal Pradesh|Uttar Pradesh|West Bengal,154,0.6299777103885521,0.7847097695292762
+1,nearby_class,Assam|Madhya Pradesh|Uttarakhand|Punjab|Himachal Pradesh|Uttar Pradesh|West Bengal,154,0.640882431432188,0.7692769709536622
+2,mean,Uttarakhand|Telangana|Tamil Nadu|Meghalaya|Punjab|Himachal Pradesh|Haryana,129,0.6103807577889149,0.9729905209738646
+2,road_class,Uttarakhand|Telangana|Tamil Nadu|Meghalaya|Punjab|Himachal Pradesh|Haryana,129,0.6277566564659446,0.9188911889838691
+2,routed,Uttarakhand|Telangana|Tamil Nadu|Meghalaya|Punjab|Himachal Pradesh|Haryana,129,0.6319315855788558,0.9314886277340715
+2,nearby,Uttarakhand|Telangana|Tamil Nadu|Meghalaya|Punjab|Himachal Pradesh|Haryana,129,0.6420873174709946,0.9007533858858614
+2,nearby_class,Uttarakhand|Telangana|Tamil Nadu|Meghalaya|Punjab|Himachal Pradesh|Haryana,129,0.6538213558266875,0.8722473474988193
+3,mean,Jharkhand|Rajasthan|Madhya Pradesh|Tamil Nadu|Andhra Pradesh|Odisha|Chhattisgarh,236,0.6084763995859004,0.8574405091637662
+3,road_class,Jharkhand|Rajasthan|Madhya Pradesh|Tamil Nadu|Andhra Pradesh|Odisha|Chhattisgarh,236,0.624218995376235,0.8226840373965038
+3,routed,Jharkhand|Rajasthan|Madhya Pradesh|Tamil Nadu|Andhra Pradesh|Odisha|Chhattisgarh,236,0.6214798109587498,0.8268024359582319
+3,nearby,Jharkhand|Rajasthan|Madhya Pradesh|Tamil Nadu|Andhra Pradesh|Odisha|Chhattisgarh,236,0.6303216818533274,0.7970110233706107
+3,nearby_class,Jharkhand|Rajasthan|Madhya Pradesh|Tamil Nadu|Andhra Pradesh|Odisha|Chhattisgarh,236,0.6425198274067455,0.784289522835439
+4,mean,Telangana|Maharashtra|Punjab|Andhra Pradesh|Himachal Pradesh|Rajasthan|Jharkhand,199,0.601896416917282,0.8269047239944861
+4,road_class,Telangana|Maharashtra|Punjab|Andhra Pradesh|Himachal Pradesh|Rajasthan|Jharkhand,199,0.6158890224578277,0.8001592854378693
+4,routed,Telangana|Maharashtra|Punjab|Andhra Pradesh|Himachal Pradesh|Rajasthan|Jharkhand,199,0.6228429067481361,0.7879457428568445
+4,nearby,Telangana|Maharashtra|Punjab|Andhra Pradesh|Himachal Pradesh|Rajasthan|Jharkhand,199,0.649148401445069,0.7245679610655226
+4,nearby_class,Telangana|Maharashtra|Punjab|Andhra Pradesh|Himachal Pradesh|Rajasthan|Jharkhand,199,0.6657434041120857,0.6985455450824184
+5,mean,Tamil Nadu|West Bengal|Kerala|Chhattisgarh|Jharkhand|Haryana|Himachal Pradesh,130,0.6270776646539883,0.7633321831120172
+5,road_class,Tamil Nadu|West Bengal|Kerala|Chhattisgarh|Jharkhand|Haryana|Himachal Pradesh,130,0.6461276095431502,0.7206640229950756
+5,routed,Tamil Nadu|West Bengal|Kerala|Chhattisgarh|Jharkhand|Haryana|Himachal Pradesh,130,0.6375721452828998,0.7450951449654168
+5,nearby,Tamil Nadu|West Bengal|Kerala|Chhattisgarh|Jharkhand|Haryana|Himachal Pradesh,130,0.6494676279245647,0.7207214665529115
+5,nearby_class,Tamil Nadu|West Bengal|Kerala|Chhattisgarh|Jharkhand|Haryana|Himachal Pradesh,130,0.6670737105404752,0.6904742006866939
+6,mean,Bihar|Uttarakhand|Meghalaya|Assam|Delhi|Tamil Nadu|West Bengal,96,0.650685244936264,0.6672533771319406
+6,road_class,Bihar|Uttarakhand|Meghalaya|Assam|Delhi|Tamil Nadu|West Bengal,96,0.6545884884305838,0.6849262821573674
+6,routed,Bihar|Uttarakhand|Meghalaya|Assam|Delhi|Tamil Nadu|West Bengal,96,0.6597034246383998,0.6532142180269417
+6,nearby,Bihar|Uttarakhand|Meghalaya|Assam|Delhi|Tamil Nadu|West Bengal,96,0.6798526067737698,0.6133005006143163
+6,nearby_class,Bihar|Uttarakhand|Meghalaya|Assam|Delhi|Tamil Nadu|West Bengal,96,0.6825597375754994,0.6371980346572581
+7,mean,Odisha|Delhi|Tamil Nadu|Chhattisgarh|Meghalaya|Madhya Pradesh|Karnataka,152,0.6555461473057562,0.7318079179400702
+7,road_class,Odisha|Delhi|Tamil Nadu|Chhattisgarh|Meghalaya|Madhya Pradesh|Karnataka,152,0.673146425983592,0.7118188479709504
+7,routed,Odisha|Delhi|Tamil Nadu|Chhattisgarh|Meghalaya|Madhya Pradesh|Karnataka,152,0.67320513019004,0.7027085099168757
+7,nearby,Odisha|Delhi|Tamil Nadu|Chhattisgarh|Meghalaya|Madhya Pradesh|Karnataka,152,0.6946707161566086,0.6748918939195184
+7,nearby_class,Odisha|Delhi|Tamil Nadu|Chhattisgarh|Meghalaya|Madhya Pradesh|Karnataka,152,0.7013742136590028,0.6842507412062195
+8,mean,Jammu & Kashmir|Maharashtra|West Bengal|Meghalaya|Karnataka|Kerala|Andhra Pradesh,148,0.6291697462168903,0.6579327868120678
+8,road_class,Jammu & Kashmir|Maharashtra|West Bengal|Meghalaya|Karnataka|Kerala|Andhra Pradesh,148,0.6497176313781305,0.6364249502960694
+8,routed,Jammu & Kashmir|Maharashtra|West Bengal|Meghalaya|Karnataka|Kerala|Andhra Pradesh,148,0.6540395409332128,0.6226559457757805
+8,nearby,Jammu & Kashmir|Maharashtra|West Bengal|Meghalaya|Karnataka|Kerala|Andhra Pradesh,148,0.6853762582967877,0.5681598016030158
+8,nearby_class,Jammu & Kashmir|Maharashtra|West Bengal|Meghalaya|Karnataka|Kerala|Andhra Pradesh,148,0.7201231656142584,0.5233148171153669
+9,mean,Jharkhand|Tamil Nadu|Haryana|Rajasthan|Punjab|Chhattisgarh|Bihar,212,0.5921555972665522,0.9788263118916448
+9,road_class,Jharkhand|Tamil Nadu|Haryana|Rajasthan|Punjab|Chhattisgarh|Bihar,212,0.6118440103610969,0.9090455607617708
+9,routed,Jharkhand|Tamil Nadu|Haryana|Rajasthan|Punjab|Chhattisgarh|Bihar,212,0.6008478300851227,0.960670460662814
+9,nearby,Jharkhand|Tamil Nadu|Haryana|Rajasthan|Punjab|Chhattisgarh|Bihar,212,0.6050586013013027,0.9284478451696838
+9,nearby_class,Jharkhand|Tamil Nadu|Haryana|Rajasthan|Punjab|Chhattisgarh|Bihar,212,0.6194933231752279,0.8838303247682192
+10,mean,Himachal Pradesh|Jharkhand|Kerala|Gujarat|Rajasthan|West Bengal|Telangana,149,0.5462512072910456,0.7684895366178119
+10,road_class,Himachal Pradesh|Jharkhand|Kerala|Gujarat|Rajasthan|West Bengal|Telangana,149,0.5618384738911323,0.72990687204596
+10,routed,Himachal Pradesh|Jharkhand|Kerala|Gujarat|Rajasthan|West Bengal|Telangana,149,0.5436639970304387,0.7624119556618238
+10,nearby,Himachal Pradesh|Jharkhand|Kerala|Gujarat|Rajasthan|West Bengal|Telangana,149,0.5567658893718805,0.7425152397282231
+10,nearby_class,Himachal Pradesh|Jharkhand|Kerala|Gujarat|Rajasthan|West Bengal|Telangana,149,0.5750575399481203,0.7137485930098157
+11,mean,West Bengal|Telangana|Delhi|Jammu & Kashmir|Bihar|Odisha|Rajasthan,142,0.5945918310330129,0.756570738570513
+11,road_class,West Bengal|Telangana|Delhi|Jammu & Kashmir|Bihar|Odisha|Rajasthan,142,0.6155915067154354,0.7029353212538407
+11,routed,West Bengal|Telangana|Delhi|Jammu & Kashmir|Bihar|Odisha|Rajasthan,142,0.5995182359215765,0.7467402248480485
+11,nearby,West Bengal|Telangana|Delhi|Jammu & Kashmir|Bihar|Odisha|Rajasthan,142,0.6151967257019558,0.7130947067781012
+11,nearby_class,West Bengal|Telangana|Delhi|Jammu & Kashmir|Bihar|Odisha|Rajasthan,142,0.6345685850119741,0.6758515498380768
+12,mean,Meghalaya|Odisha|Chhattisgarh|Gujarat|Madhya Pradesh|Kerala|Uttarakhand,112,0.5860286946250041,0.7718110823043508
+12,road_class,Meghalaya|Odisha|Chhattisgarh|Gujarat|Madhya Pradesh|Kerala|Uttarakhand,112,0.6016677689280518,0.7509060477561188
+12,routed,Meghalaya|Odisha|Chhattisgarh|Gujarat|Madhya Pradesh|Kerala|Uttarakhand,112,0.5879500931650048,0.7474344825058044
+12,nearby,Meghalaya|Odisha|Chhattisgarh|Gujarat|Madhya Pradesh|Kerala|Uttarakhand,112,0.5806794201715358,0.75584953826549
+12,nearby_class,Meghalaya|Odisha|Chhattisgarh|Gujarat|Madhya Pradesh|Kerala|Uttarakhand,112,0.6004446427663273,0.737858462514696
+13,mean,Assam|Chhattisgarh|Meghalaya|Andhra Pradesh|Odisha|Madhya Pradesh|Uttar Pradesh,182,0.6538345250831377,0.7372317443298183
+13,road_class,Assam|Chhattisgarh|Meghalaya|Andhra Pradesh|Odisha|Madhya Pradesh|Uttar Pradesh,182,0.6685306604906565,0.7128609617510951
+13,routed,Assam|Chhattisgarh|Meghalaya|Andhra Pradesh|Odisha|Madhya Pradesh|Uttar Pradesh,182,0.6650556189631895,0.7041698975653057
+13,nearby,Assam|Chhattisgarh|Meghalaya|Andhra Pradesh|Odisha|Madhya Pradesh|Uttar Pradesh,182,0.6811419156254566,0.6643453848068053
+13,nearby_class,Assam|Chhattisgarh|Meghalaya|Andhra Pradesh|Odisha|Madhya Pradesh|Uttar Pradesh,182,0.6950607514732843,0.6497056412817458
+14,mean,Delhi|West Bengal|Uttar Pradesh|Tamil Nadu|Jharkhand|Odisha|Meghalaya,146,0.6560475155913563,0.638449697267626
+14,road_class,Delhi|West Bengal|Uttar Pradesh|Tamil Nadu|Jharkhand|Odisha|Meghalaya,146,0.6751025963007583,0.6162315992075215
+14,routed,Delhi|West Bengal|Uttar Pradesh|Tamil Nadu|Jharkhand|Odisha|Meghalaya,146,0.6575123198187451,0.6295887323730335
+14,nearby,Delhi|West Bengal|Uttar Pradesh|Tamil Nadu|Jharkhand|Odisha|Meghalaya,146,0.6701727658175372,0.6050093614087263
+14,nearby_class,Delhi|West Bengal|Uttar Pradesh|Tamil Nadu|Jharkhand|Odisha|Meghalaya,146,0.6899799458722038,0.5879508734089121
+15,mean,Jammu & Kashmir|Telangana|Meghalaya|Jharkhand|Chhattisgarh|Andhra Pradesh|Haryana,131,0.641117207855046,0.7813640198803854
+15,road_class,Jammu & Kashmir|Telangana|Meghalaya|Jharkhand|Chhattisgarh|Andhra Pradesh|Haryana,131,0.662736521243401,0.724014748686219
+15,routed,Jammu & Kashmir|Telangana|Meghalaya|Jharkhand|Chhattisgarh|Andhra Pradesh|Haryana,131,0.6683857183602118,0.7333417343885672
+15,nearby,Jammu & Kashmir|Telangana|Meghalaya|Jharkhand|Chhattisgarh|Andhra Pradesh|Haryana,131,0.6914654796443895,0.6807332441578282
+15,nearby_class,Jammu & Kashmir|Telangana|Meghalaya|Jharkhand|Chhattisgarh|Andhra Pradesh|Haryana,131,0.7157344479881348,0.6252260871433634
+16,mean,Odisha|Delhi|Haryana|Kerala|Jammu & Kashmir|Assam|Tamil Nadu,114,0.6325080743998579,0.83962925094189
+16,road_class,Odisha|Delhi|Haryana|Kerala|Jammu & Kashmir|Assam|Tamil Nadu,114,0.6589311673555964,0.7639570023630342
+16,routed,Odisha|Delhi|Haryana|Kerala|Jammu & Kashmir|Assam|Tamil Nadu,114,0.6449212131506497,0.8170078926373116
+16,nearby,Odisha|Delhi|Haryana|Kerala|Jammu & Kashmir|Assam|Tamil Nadu,114,0.6443026426174028,0.8122184382385295
+16,nearby_class,Odisha|Delhi|Haryana|Kerala|Jammu & Kashmir|Assam|Tamil Nadu,114,0.6656065277998342,0.7606112665689361
+17,mean,Gujarat|Haryana|Delhi|Chhattisgarh|Uttar Pradesh|Meghalaya|Rajasthan,211,0.5814558691505329,0.8382172271250653
+17,road_class,Gujarat|Haryana|Delhi|Chhattisgarh|Uttar Pradesh|Meghalaya|Rajasthan,211,0.6018783991750455,0.7681986971101901
+17,routed,Gujarat|Haryana|Delhi|Chhattisgarh|Uttar Pradesh|Meghalaya|Rajasthan,211,0.5753010306496887,0.8206778156553036
+17,nearby,Gujarat|Haryana|Delhi|Chhattisgarh|Uttar Pradesh|Meghalaya|Rajasthan,211,0.5685215323764011,0.8231628599186347
+17,nearby_class,Gujarat|Haryana|Delhi|Chhattisgarh|Uttar Pradesh|Meghalaya|Rajasthan,211,0.5854188140699783,0.7769916602154173
+18,mean,Maharashtra|Jammu & Kashmir|Uttarakhand|Karnataka|Bihar|Tamil Nadu|Uttar Pradesh,211,0.6724560354276613,0.6582366882081057
+18,road_class,Maharashtra|Jammu & Kashmir|Uttarakhand|Karnataka|Bihar|Tamil Nadu|Uttar Pradesh,211,0.6907405420662023,0.6383362124927684
+18,routed,Maharashtra|Jammu & Kashmir|Uttarakhand|Karnataka|Bihar|Tamil Nadu|Uttar Pradesh,211,0.6862840030678845,0.6356881772193402
+18,nearby,Maharashtra|Jammu & Kashmir|Uttarakhand|Karnataka|Bihar|Tamil Nadu|Uttar Pradesh,211,0.7140278787485538,0.5808757470879062
+18,nearby_class,Maharashtra|Jammu & Kashmir|Uttarakhand|Karnataka|Bihar|Tamil Nadu|Uttar Pradesh,211,0.733129621500088,0.561468960648121
+19,mean,Jharkhand|Delhi|Madhya Pradesh|Meghalaya|Gujarat|Telangana|Tamil Nadu,149,0.6024778119746924,0.7560696045615641
+19,road_class,Jharkhand|Delhi|Madhya Pradesh|Meghalaya|Gujarat|Telangana|Tamil Nadu,149,0.6132247574180058,0.7488735432643323
+19,routed,Jharkhand|Delhi|Madhya Pradesh|Meghalaya|Gujarat|Telangana|Tamil Nadu,149,0.6141636025229398,0.7315802333380279
+19,nearby,Jharkhand|Delhi|Madhya Pradesh|Meghalaya|Gujarat|Telangana|Tamil Nadu,149,0.6216997814874338,0.7321788945706996
+19,nearby_class,Jharkhand|Delhi|Madhya Pradesh|Meghalaya|Gujarat|Telangana|Tamil Nadu,149,0.634306180317731,0.727858314148819

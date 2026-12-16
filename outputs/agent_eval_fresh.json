@@ -1,0 +1,193 @@
+{
+ "model": "qwen3.5:4b",
+ "questions": 18,
+ "numeric_correct": 14,
+ "numeric_total": 15,
+ "refusals_correct": 3,
+ "refusals_total": 3,
+ "accuracy": 0.9444,
+ "seconds": 64,
+ "rows": [
+  {
+   "q": "Give me the value of goods trucked from Uttarakhand into Rajasthan in 2023-24.",
+   "truth": 12441.4,
+   "answer": "Rs crore, FY 2023-24, road: 12441.4",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "Give me the value of goods trucked from Other Territory into Tamil Nadu in 2023-24.",
+   "truth": 257625.1,
+   "answer": "Rs crore, FY 2023-24, road: 257625.1",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "Give me the value of goods trucked from Uttar Pradesh into Tamil Nadu in 2023-24.",
+   "truth": 18651.2,
+   "answer": "Rs crore, FY 2023-24, road: 18651.2",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "Give me the value of goods trucked from Punjab into Uttar Pradesh in 2023-24.",
+   "truth": 34165.8,
+   "answer": "Rs crore, FY 2023-24, road: 34165.8",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much cement went by road from Gujarat to Maharashtra?",
+   "truth": 1122.9,
+   "answer": "Rs crore, FY 2023-24, road: 1122.9 (5-95% band: 756.2 - 1795.2)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much iron and steel went by road from Odisha to West Bengal?",
+   "truth": 14232.2,
+   "answer": "Rs crore, FY 2023-24, road: 10916.6 to 21400.4",
+   "correct": false,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much cereals went by road from Punjab to Haryana?",
+   "truth": 820.0,
+   "answer": "Rs crore, FY 2023-24, road: 820.0 [568.5, 1152.4]",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "How much pharmaceutical products went by road from Maharashtra to Karnataka?",
+   "truth": 813.2,
+   "answer": "Rs crore, FY 2023-24, road: 813.2 (5-95% band: 430.1 to 1126.5)",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_flow"
+   ]
+  },
+  {
+   "q": "What does Kerala bring in most by road, and worth how much?",
+   "truth": 19106.7,
+   "answer": "Kerala brings in ROAD VEHICLES AND PARTS worth Rs 19,106.7 crore by road in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "What does Bihar bring in most by road, and worth how much?",
+   "truth": 16001.8,
+   "answer": "Bihar brings in IRON & STEEL by road, worth Rs 16,001.8 crore, FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_commodities"
+   ]
+  },
+  {
+   "q": "Where does West Bengal send most of its road freight, and how much?",
+   "truth": 50331.9,
+   "answer": "West Bengal sends most of its road freight to OTHER TERRITORY at Rs 50,331.9 crore in FY 2023-24.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "top_partners"
+   ]
+  },
+  {
+   "q": "How much rail freight arrived in Visakhapatnam district, in tonnes?",
+   "truth": 17142349,
+   "answer": "Rail freight arriving in Visakhapatnam district was 17.14 million tonnes, FY 2024-25.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "district_rail"
+   ]
+  },
+  {
+   "q": "How much rail freight arrived in Bellary district, in tonnes?",
+   "truth": 29459766,
+   "answer": "Rail freight arriving in Bellary district was 29.46 million tonnes, FY 2024-25.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "district_rail"
+   ]
+  },
+  {
+   "q": "How far is it by road from Jaipur to Ahmedabad?",
+   "truth": 709,
+   "answer": "Road distance from Jaipur to Ahmedabad is 709 km (14.5 hours).",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "road_distance"
+   ]
+  },
+  {
+   "q": "How far is it by road from Bilaspur, Chhattisgarh to Nagpur?",
+   "truth": 414,
+   "answer": "The road distance from Bilaspur, Chhattisgarh to Nagpur is 414 km.",
+   "correct": true,
+   "tools": [
+    "find_name",
+    "find_name",
+    "find_name",
+    "road_distance"
+   ]
+  },
+  {
+   "q": "What was the road freight value from Gujarat to Nepal?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  },
+  {
+   "q": "How many tonnes of rail freight left Mumbai airport?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  },
+  {
+   "q": "Which company owns the most trucks in India?",
+   "truth": "refuse",
+   "answer": "Not in PRAVAH data.",
+   "correct": true,
+   "tools": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "note": "FY 2023-24 road value; districts by population; all-or-nothing fastest truck path on OSM motorway/trunk/primary; plazas within 2 km of an edge; 70/30 split",
+ "results": [
+  {
+   "flows": "published_DGCIS",
+   "plazas": 541,
+   "test_plazas": 142,
+   "plazas_with_load": 366,
+   "positive_load_test": 93,
+   "wape_test": 0.7446488079385157,
+   "mean_baseline_cpc": 0.6018234542431542,
+   "logcorr_test": 0.2924,
+   "cpc_test": 0.6142,
+   "share_from_load": 0.0901
+  },
+  {
+   "flows": "gravity_same_totals",
+   "plazas": 541,
+   "test_plazas": 142,
+   "plazas_with_load": 366,
+   "positive_load_test": 93,
+   "wape_test": 0.7387480819323651,
+   "mean_baseline_cpc": 0.6018234542431542,
+   "logcorr_test": 0.2974,
+   "cpc_test": 0.6176,
+   "share_from_load": 0.1028
+  },
+  {
+   "flows": "independence_same_totals",
+   "plazas": 541,
+   "test_plazas": 142,
+   "plazas_with_load": 366,
+   "positive_load_test": 93,
+   "wape_test": 0.7509011712818617,
+   "mean_baseline_cpc": 0.6018234542431542,
+   "logcorr_test": 0.3094,
+   "cpc_test": 0.6115,
+   "share_from_load": 0.0628
+  }
+ ],
+ "calibration": "equal-weight NNLS, positive loads only for log correlation, all test plazas for CPC",
+ "seconds": 79
+}

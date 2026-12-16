@@ -1,0 +1,1 @@
+12 Dec. Compare powers, rail access filter, and rail intensity weighting with strict mixture. Require >=0.005 mean CPC improvement on both footprints and gains on all 5 splits in each before adoption. Splits are exploratory.

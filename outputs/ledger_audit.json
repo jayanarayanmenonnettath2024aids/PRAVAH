@@ -1,0 +1,98 @@
+{
+ "2022-23": {
+  "national_ratio_dgcis_over_gstn": {
+   "out": 4.919465719387318,
+   "in": 4.670083962215187,
+   "intra": 2.3623364433790965
+  },
+  "totals_cr": {
+   "dgcis_inter": 62999856.00740428,
+   "gstn_out": 12806239.457899999,
+   "gstn_in": 13490090.652999999,
+   "dgcis_intra": 31353408.742237765,
+   "gstn_intra": 13272202.962500002
+  },
+  "median_state_ratio": {
+   "out": 1.0014919073452422,
+   "in": 1.0061444290359758,
+   "intra": 1.0003934129567804
+  },
+  "flagged_states": {
+   "out": [
+    "DELHI",
+    "DNH-DD",
+    "MAHARASHTRA",
+    "OTHER TERRITORY"
+   ],
+   "in": [
+    "DNH-DD",
+    "GUJARAT",
+    "MAHARASHTRA",
+    "OTHER TERRITORY"
+   ],
+   "intra": [
+    "ANDHRA PRADESH",
+    "DNH-DD",
+    "MAHARASHTRA",
+    "OTHER TERRITORY",
+    "SIKKIM",
+    "TAMIL NADU"
+   ]
+  },
+  "corr_log_unflagged": {
+   "out": 0.9996349156791313,
+   "in": 0.9969236522376107,
+   "intra": 0.998319166959939
+  },
+  "share_of_dgcis_value_in_flagged_states": {
+   "out": 0.8302969025348937,
+   "in": 0.8243945799405774,
+   "intra": 0.6727461419513805
+  }
+ },
+ "2023-24": {
+  "national_ratio_dgcis_over_gstn": {
+   "out": 0.7600447449433754,
+   "in": 0.7208680833431098,
+   "intra": 0.6763919893410927
+  },
+  "totals_cr": {
+   "dgcis_inter": 10352709.470507698,
+   "gstn_out": 13621184.199199999,
+   "gstn_in": 14361447.967699999,
+   "dgcis_intra": 9967077.509602467,
+   "gstn_intra": 14735652.797
+  },
+  "median_state_ratio": {
+   "out": 0.7287005753939738,
+   "in": 0.651914033038863,
+   "intra": 0.7549593332886801
+  },
+  "flagged_states": {
+   "out": [
+    "DNH-DD",
+    "MAHARASHTRA",
+    "OTHER TERRITORY"
+   ],
+   "in": [
+    "DNH-DD",
+    "OTHER TERRITORY"
+   ],
+   "intra": [
+    "DNH-DD",
+    "MAHARASHTRA",
+    "OTHER TERRITORY"
+   ]
+  },
+  "corr_log_unflagged": {
+   "out": 0.9991135289778605,
+   "in": 0.9995207813966936,
+   "intra": 0.9996933291986742
+  },
+  "share_of_dgcis_value_in_flagged_states": {
+   "out": 0.22137472371867348,
+   "in": 0.13198661661803446,
+   "intra": 0.09008557858075929
+  }
+ }
+}

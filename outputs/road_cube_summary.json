@@ -1,0 +1,139 @@
+{
+  "source": "DGCI&S inter-state movement of goods by road (e-way bill), FY2023-24, INR crore",
+  "raw_margin_totals": {
+    "matrix_interstate_lakh_cr": 103.527,
+    "outward_lakh_cr": 104.293,
+    "inward_lakh_cr": 104.293
+  },
+  "states": 33,
+  "chapters": 90,
+  "cells_over_1cr": 42886,
+  "other_territory_share_of_interstate": 0.295,
+  "ipf": {
+    "iterations": 20.0,
+    "margin_error": 7.395949736776308e-08
+  },
+  "value_weighted_median_rel_band_p05_p95": 0.7673478000964616,
+  "top_flows": [
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "TAMIL NADU",
+      "chapter": 85,
+      "point_cr": 53057.0,
+      "p05_cr": 33593.0,
+      "p95_cr": 77823.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "TAMIL NADU",
+      "chapter": 84,
+      "point_cr": 46946.0,
+      "p05_cr": 32216.0,
+      "p95_cr": 68116.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "GUJARAT",
+      "chapter": 29,
+      "point_cr": 41473.0,
+      "p05_cr": 30045.0,
+      "p95_cr": 55134.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "KARNATAKA",
+      "chapter": 85,
+      "point_cr": 39059.0,
+      "p05_cr": 28390.0,
+      "p95_cr": 49984.0
+    },
+    {
+      "orig": "GUJARAT",
+      "dest": "OTHER TERRITORY",
+      "chapter": 29,
+      "point_cr": 37420.0,
+      "p05_cr": 30706.0,
+      "p95_cr": 50254.0
+    },
+    {
+      "orig": "TAMIL NADU",
+      "dest": "OTHER TERRITORY",
+      "chapter": 87,
+      "point_cr": 36598.0,
+      "p05_cr": 27552.0,
+      "p95_cr": 52638.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "UTTAR PRADESH",
+      "chapter": 85,
+      "point_cr": 35516.0,
+      "p05_cr": 25531.0,
+      "p95_cr": 51935.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "MAHARASHTRA",
+      "chapter": 85,
+      "point_cr": 33484.0,
+      "p05_cr": 25563.0,
+      "p95_cr": 45944.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "GUJARAT",
+      "chapter": 39,
+      "point_cr": 32982.0,
+      "p05_cr": 24834.0,
+      "p95_cr": 45675.0
+    },
+    {
+      "orig": "UTTAR PRADESH",
+      "dest": "HARYANA",
+      "chapter": 85,
+      "point_cr": 32194.0,
+      "p05_cr": 24628.0,
+      "p95_cr": 39637.0
+    },
+    {
+      "orig": "HARYANA",
+      "dest": "UTTAR PRADESH",
+      "chapter": 85,
+      "point_cr": 31924.0,
+      "p05_cr": 21135.0,
+      "p95_cr": 43384.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "GUJARAT",
+      "chapter": 84,
+      "point_cr": 31098.0,
+      "p05_cr": 23271.0,
+      "p95_cr": 50017.0
+    },
+    {
+      "orig": "OTHER TERRITORY",
+      "dest": "MAHARASHTRA",
+      "chapter": 84,
+      "point_cr": 29306.0,
+      "p05_cr": 22974.0,
+      "p95_cr": 40561.0
+    },
+    {
+      "orig": "TAMIL NADU",
+      "dest": "OTHER TERRITORY",
+      "chapter": 85,
+      "point_cr": 29148.0,
+      "p05_cr": 23687.0,
+      "p95_cr": 46956.0
+    },
+    {
+      "orig": "TAMIL NADU",
+      "dest": "OTHER TERRITORY",
+      "chapter": 84,
+      "point_cr": 28790.0,
+      "p05_cr": 21997.0,
+      "p95_cr": 46140.0
+    }
+  ]
+}

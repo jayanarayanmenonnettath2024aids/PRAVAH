@@ -1,0 +1,156 @@
+{
+ "states": 32,
+ "beta_per_km": 0.00103979841848149,
+ "tl_target_km": 1048.099551564197,
+ "flagged_cells": [
+  [
+   "ANDHRA PRADESH",
+   "ANDHRA PRADESH",
+   3751328.4429143956
+  ],
+  [
+   "DELHI",
+   "MAHARASHTRA",
+   2099832.4365835483
+  ],
+  [
+   "MAHARASHTRA",
+   "GUJARAT",
+   33811271.07980587
+  ],
+  [
+   "MAHARASHTRA",
+   "MAHARASHTRA",
+   4727423.212983963
+  ],
+  [
+   "MIZORAM",
+   "MIZORAM",
+   1085.450859932
+  ],
+  [
+   "SIKKIM",
+   "SIKKIM",
+   5804.346712875
+  ],
+  [
+   "TAMIL NADU",
+   "TAMIL NADU",
+   12273852.453410095
+  ]
+ ],
+ "flagged_inter_count": 2,
+ "flagged_share_full_fy23_inter_value": 0.5700188189663297,
+ "flagged_share_matched_fy23_inter_value": 0.7687661787153638,
+ "results": [
+  {
+   "margins": "oracle_margins",
+   "estimator": "P0_independence",
+   "cpc_inter": 0.7066515239717297,
+   "cpc_inter_excl_MH": 0.6877211211615963,
+   "median_abs_pct_err_top_quartile_pairs": 53.40438809421,
+   "share_pairs_within_25pct_top_quartile": 0.20161290322580644
+  },
+  {
+   "margins": "oracle_margins",
+   "estimator": "P1_gravity",
+   "cpc_inter": 0.8703345117925272,
+   "cpc_inter_excl_MH": 0.8600181013750839,
+   "median_abs_pct_err_top_quartile_pairs": 22.61051517396463,
+   "share_pairs_within_25pct_top_quartile": 0.5443548387096774
+  },
+  {
+   "margins": "oracle_margins",
+   "estimator": "P2_last_year_raw",
+   "cpc_inter": 0.819862097282051,
+   "cpc_inter_excl_MH": 0.8800098017497686,
+   "median_abs_pct_err_top_quartile_pairs": 18.032048058200285,
+   "share_pairs_within_25pct_top_quartile": 0.625
+  },
+  {
+   "margins": "oracle_margins",
+   "estimator": "P3_last_year_fixed",
+   "cpc_inter": 0.9437219793050807,
+   "cpc_inter_excl_MH": 0.9436539311151235,
+   "median_abs_pct_err_top_quartile_pairs": 8.26571991661612,
+   "share_pairs_within_25pct_top_quartile": 0.9112903225806451
+  },
+  {
+   "margins": "gstn_forecast_margins",
+   "estimator": "P0_independence",
+   "cpc_inter": 0.6304804952139842,
+   "cpc_inter_excl_MH": 0.6437220278772626,
+   "median_abs_pct_err_top_quartile_pairs": 82.06420999116665,
+   "share_pairs_within_25pct_top_quartile": 0.1693548387096774
+  },
+  {
+   "margins": "gstn_forecast_margins",
+   "estimator": "P1_gravity",
+   "cpc_inter": 0.7344582896139308,
+   "cpc_inter_excl_MH": 0.7831850339104047,
+   "median_abs_pct_err_top_quartile_pairs": 53.93688244954713,
+   "share_pairs_within_25pct_top_quartile": 0.2862903225806452
+  },
+  {
+   "margins": "gstn_forecast_margins",
+   "estimator": "P2_last_year_raw",
+   "cpc_inter": 0.7067665328869034,
+   "cpc_inter_excl_MH": 0.7459256760806604,
+   "median_abs_pct_err_top_quartile_pairs": 53.98149401213088,
+   "share_pairs_within_25pct_top_quartile": 0.1693548387096774
+  },
+  {
+   "margins": "gstn_forecast_margins",
+   "estimator": "P3_last_year_fixed",
+   "cpc_inter": 0.772993002575247,
+   "cpc_inter_excl_MH": 0.8350597411892224,
+   "median_abs_pct_err_top_quartile_pairs": 33.77392612923386,
+   "share_pairs_within_25pct_top_quartile": 0.3951612903225806
+  },
+  {
+   "margins": "gstn_shares_known_total",
+   "estimator": "P0_independence",
+   "cpc_inter": 0.6871023272200203,
+   "cpc_inter_excl_MH": 0.672435636200607,
+   "median_abs_pct_err_top_quartile_pairs": 55.07135945007187,
+   "share_pairs_within_25pct_top_quartile": 0.15725806451612903
+  },
+  {
+   "margins": "gstn_shares_known_total",
+   "estimator": "P1_gravity",
+   "cpc_inter": 0.8267014177553762,
+   "cpc_inter_excl_MH": 0.8403266479455996,
+   "median_abs_pct_err_top_quartile_pairs": 27.70491229357257,
+   "share_pairs_within_25pct_top_quartile": 0.4838709677419355
+  },
+  {
+   "margins": "gstn_shares_known_total",
+   "estimator": "P2_last_year_raw",
+   "cpc_inter": 0.8220098833101764,
+   "cpc_inter_excl_MH": 0.8557901380182805,
+   "median_abs_pct_err_top_quartile_pairs": 15.73093647282145,
+   "share_pairs_within_25pct_top_quartile": 0.6774193548387096
+  },
+  {
+   "margins": "gstn_shares_known_total",
+   "estimator": "P3_last_year_fixed",
+   "cpc_inter": 0.8618815532089958,
+   "cpc_inter_excl_MH": 0.8853837646090359,
+   "median_abs_pct_err_top_quartile_pairs": 21.488871819017547,
+   "share_pairs_within_25pct_top_quartile": 0.5766129032258065
+  }
+ ],
+ "margin_cpc": {
+  "gstn_forecast_margins": {
+   "out": 0.7768005459681687,
+   "inc": 0.7768327495608927,
+   "out_excl_MH": 0.8233615271415976
+  },
+  "gstn_shares_known_total": {
+   "out": 0.9008242667937665,
+   "inc": 0.9364420352412626,
+   "out_excl_MH": 0.9367166560088297
+  }
+ },
+ "note": "Inter-state cells only; Other Territory and unmapped UTs excluded; value INR crore"
+}

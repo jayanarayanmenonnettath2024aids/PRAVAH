@@ -1,0 +1,52 @@
+{
+  "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "fixes_whole_panel": {
+    "osv_shift_fixed": 3008,
+    "count_amount_swap_dropped": 40
+  },
+  "raw_parse_vs_xlsx": {
+    "plaza_months_xlsx": 9839,
+    "plaza_months_pdf": 8533,
+    "matched_by_name": 8532,
+    "exact_row_match_share": 0.9292,
+    "heavy_corr_log": 0.88976,
+    "national_total_max_abs_rel_err": 0.03683,
+    "national_total_rel_err_by_month": {
+      "4": 0.00907,
+      "5": 0.01246,
+      "6": 0.02931,
+      "7": 0.01547,
+      "8": 0.02287,
+      "9": 0.03047,
+      "10": -0.00769,
+      "11": 0.03683
+    }
+  },
+  "cleaned_parse_vs_xlsx": {
+    "plaza_months_xlsx": 9839,
+    "plaza_months_pdf": 8523,
+    "matched_by_name": 8522,
+    "exact_row_match_share": 0.9998,
+    "heavy_corr_log": 0.99999,
+    "national_total_max_abs_rel_err": 0.02648,
+    "national_total_rel_err_by_month": {
+      "4": -0.0,
+      "5": -0.0,
+      "6": -0.00025,
+      "7": -0.0,
+      "8": -0.00014,
+      "9": -0.0003,
+      "10": -0.00769,
+      "11": 0.02648
+    }
+  }
+}

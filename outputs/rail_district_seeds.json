@@ -1,0 +1,33 @@
+{
+ "per_seed": [
+  {
+   "learned": 0.1693,
+   "mixture": 0.2078,
+   "population": 0.049
+  },
+  {
+   "learned": 0.1942,
+   "mixture": 0.2099,
+   "population": 0.049
+  },
+  {
+   "learned": 0.1638,
+   "mixture": 0.2005,
+   "population": 0.049
+  },
+  {
+   "learned": 0.1635,
+   "mixture": 0.2034,
+   "population": 0.049
+  },
+  {
+   "learned": 0.1744,
+   "mixture": 0.2107,
+   "population": 0.049
+  }
+ ],
+ "mixture_mean": 0.2065,
+ "mixture_min": 0.2005,
+ "mixture_max": 0.2107,
+ "original_coverage_seed0": 0.1769
+}

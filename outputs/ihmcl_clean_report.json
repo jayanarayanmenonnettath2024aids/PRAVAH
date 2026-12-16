@@ -1,0 +1,17 @@
+{
+  "osv_shift_fixed": 3008,
+  "count_amount_swap_dropped": 40,
+  "raw_rows": 58461,
+  "clean_rows": 58471,
+  "xlsx_months": [
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "rows_from_xlsx": 9932
+}

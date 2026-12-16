@@ -1,0 +1,109 @@
+{
+ "reviewed_districts": 16,
+ "stations": 2986,
+ "located": 2514,
+ "in_district": 2507,
+ "state_conflicts_dropped": 23,
+ "ambiguous_names_skipped": 54,
+ "tonnes_share_in_district": 0.766,
+ "by_source_tonnes_share": {
+  "datameet": 0.0064,
+  "facility_review": 0.0633,
+  "name_gazetteer": 0.5456,
+  "osm": 0.1452,
+  "served_by": 0.0055
+ },
+ "districts_with_station": 547,
+ "top_unlocated": [
+  [
+   "MTPK",
+   "MSEB THERMAL POWER PLANT",
+   "MAHARASHTRA",
+   16843937.0
+  ],
+  [
+   "PSRS",
+   "IN-PLANT YRD OF(P.K.MINES)M/S ADANI TRACK MGMT SERVS PVT LTD",
+   "CHHATTISGARH",
+   13633735.0
+  ],
+  [
+   "MAVB",
+   "PRIVATE SIDING OF M/S VEDANTA LIMITED",
+   "ODISHA",
+   10241094.0
+  ],
+  [
+   "MVAA",
+   "PRIVATE SIDING OF M/S VEDANTA LIMITED",
+   "ODISHA",
+   9615233.0
+  ],
+  [
+   "MAIL",
+   "ARYAN ISPAT AND POWER PVT. LTD",
+   "ODISHA",
+   8567972.0
+  ],
+  [
+   "JBCT",
+   "M/s NUVOCO VISTAS CORPORATION LTD",
+   "JHARKHAND",
+   8294207.0
+  ],
+  [
+   "UTCM",
+   "M/s.ULTRA TECH CEMENT LIMITED (UNIT:RAJASHREE CEMENT WORKS)",
+   "KARNATAKA",
+   7994338.0
+  ],
+  [
+   "KTPG",
+   "KOTHAGUDEM THERMAL POWER STATION SIDING FOR APGENCO.",
+   "TELANGANA",
+   7795714.0
+  ],
+  [
+   "UCLJ",
+   "M/S ULTRA TECH.CEMENT LTD",
+   "ANDHRA PRADESH",
+   7753848.0
+  ],
+  [
+   "MCLK",
+   "KANIKA SIDING OF MCL",
+   "ODISHA",
+   7718746.0
+  ],
+  [
+   "FGTP",
+   "FEROZE GANDHI THERMAL POWER PROJECT SDG",
+   "UTTAR PRADESH",
+   7240132.0
+  ],
+  [
+   "SEBD",
+   "PRIVATE SIDING OF M/S VEDANTA LIMITED",
+   "ODISHA",
+   7214397.0
+  ],
+  [
+   "TTGR",
+   "M/S TELANGANA SUPER THERMAL POWER PROJECT PHASE-I",
+   "TELANGANA",
+   7158153.0
+  ],
+  [
+   "GTPS",
+   "RSEB BG SDG",
+   "RAJASTHAN",
+   7146953.0
+  ],
+  [
+   "PJPD",
+   "IN PLANT PRIVATE SIDING OF M/S. JINDAL STEEL LTD.",
+   "ODISHA",
+   7028849.0
+  ]
+ ]
+}

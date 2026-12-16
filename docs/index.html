@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRAVAH: India's Real-Time Freight Flow Ledger</title>
+<style>
+  :root { --ink:#111827; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb; --bg:#f9fafb; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:48px 24px 80px; }
+  .eyebrow { color:var(--accent); font-weight:600; font-size:13px; letter-spacing:.06em; text-transform:uppercase; }
+  h1 { font-size:36px; line-height:1.15; margin:8px 0 12px; }
+  .lede { font-size:18px; color:#374151; max-width:720px; }
+  .cta { display:flex; gap:12px; flex-wrap:wrap; margin:24px 0 40px; }
+  .cta a { padding:10px 16px; border-radius:8px; text-decoration:none; font-weight:600; border:1px solid var(--line); color:var(--ink); background:#fff; }
+  .cta a.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:36px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .v { font-size:26px; font-weight:700; }
+  .card .k { color:var(--muted); font-size:14px; }
+  .tag { display:inline-block; font-size:11px; font-weight:700; padding:2px 7px; border-radius:99px; margin-top:6px; }
+  .REAL { background:#dcfce7; color:#166534; } .SCENARIO { background:#fef3c7; color:#92400e; } .SYNTHETIC { background:#e0e7ff; color:#3730a3; }
+  h2 { font-size:22px; margin:36px 0 12px; }
+  img { width:100%; background:#fff; border:1px solid var(--line); border-radius:12px; margin:8px 0; }
+  ul { padding-left:20px; } li { margin:4px 0; }
+  footer { color:var(--muted); font-size:14px; margin-top:48px; border-top:1px solid var(--line); padding-top:16px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">NLDSL DigiTwin Grand Challenge 2026 · Freight Transport Model, Sector A</div>
+  <h1>PRAVAH: India's Real-Time Freight Flow Ledger</h1>
+  <p class="lede">E-way bills count rupees, FASTag counts trucks, and rail, port and coal data count tonnes. PRAVAH audits all three and reconciles them into one state × state × commodity × mode ledger, rolled forward monthly, downscaled to districts and tested on held-out data.</p>
+  <div class="cta">
+    <a class="primary" href="planner.html">Open the corridor planner</a>
+    <a href="https://github.com/OWNER/REPO">Code and evidence</a>
+    <a href="https://github.com/OWNER/REPO/blob/main/docs/CLAIMS_AUDIT.md">Claims audit</a>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="v">0.847</div><div class="k">Rail cube CPC, FY2024-25, vs 0.678 for gravity</div><span class="tag REAL">REAL</span></div>
+    <div class="card"><div class="v">0.944</div><div class="k">Road back-test CPC FY23→FY24, vs 0.870 for gravity</div><span class="tag REAL">REAL</span></div>
+    <div class="card"><div class="v">3.0%</div><div class="k">Monthly WAPE one month ahead, vs 9.0% same-month-last-year</div><span class="tag REAL">REAL</span></div>
+    <div class="card"><div class="v">6.4 Mt/yr</div><div class="k">Western DFC shift, P5–P95 2.6–14.7, full eligibility, no capacity limit</div><span class="tag SCENARIO">SCENARIO</span></div>
+  </div>
+
+  <h2>Held-out accuracy</h2>
+  <img src="figures/rail_cpc_by_method.png" alt="Rail CPC by method">
+  <img src="figures/monthly_wape_by_method.png" alt="Monthly WAPE by method">
+  <h2>Scenario vs reference</h2>
+  <img src="figures/wdfc_scenario_range.png" alt="Western DFC scenario range">
+
+  <h2>What we do not claim</h2>
+  <ul>
+    <li>Real-time accuracy: the real-time path runs on <span class="tag SYNTHETIC">SYNTHETIC</span> feeds until live access exists.</li>
+    <li>District and plaza precision: district OD CPC 0.21, plaza log correlation 0.29. Early, and reported as such.</li>
+    <li>Calibrated coverage of uncertainty ranges: not yet measured.</li>
+  </ul>
+
+  <footer>Team NOVACORE, Sri Eshwar College of Engineering, Coimbatore · Code Apache-2.0 · Every number is read from <code>outputs/</code> of the gated evidence run of 12 Dec 2026.</footer>
+</main>
+</body>
+</html>

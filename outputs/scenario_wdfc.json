@@ -1,0 +1,48 @@
+{
+ "year": "2023-24",
+ "scope": "Illustrative potential. Eligibility 100%, no capacity constraint.",
+ "draws": 4000,
+ "seed": 0,
+ "cost_reduction_range": [
+  0.1,
+  0.25
+ ],
+ "corridor_pairs": 20,
+ "base_rail_Mt": 69.66564859999998,
+ "base_road_value_lakh_cr": 8.01222605354792,
+ "rail_share_tonnes_ref": [
+  0.1936724332860416,
+  0.3767899544619161,
+  0.6096790496622623
+ ],
+ "rail_share_tonnes_scn": [
+  0.2211919545120813,
+  0.4160771925264061,
+  0.6474074593267658
+ ],
+ "diverted_Mt_per_yr": [
+  2.6453668899709535,
+  6.394059335962535,
+  14.747771484742138
+ ],
+ "truck_trips_avoided_lakh_per_yr": [
+  1.281510326722658,
+  3.2469909679976405,
+  7.654503154893888
+ ],
+ "road_tkm_avoided_bn": [
+  2.877811409195299,
+  6.9277445620939035,
+  15.90982052817213
+ ],
+ "corridor_co2_change_pct": [
+  -8.356479498770495,
+  -3.8667782439383624,
+  -1.5947558759526534
+ ],
+ "drivers_spearman": {
+  "value_density": -0.5536478108529881,
+  "rail_cost_cut": 0.5502525495782843,
+  "logit_scale": 0.6048597243037327
+ }
+}

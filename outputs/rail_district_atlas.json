@@ -1,0 +1,34 @@
+{
+ "original_pair_coverage": 0.48997177916276985,
+ "additional_mapped_Mt": 162.7299911,
+ "tonnes_total": 1574990091,
+ "placed_both_ends_share": 0.5933,
+ "placed_origin_share": 0.7608,
+ "district_pairs": 18556,
+ "origin_districts": 509,
+ "dest_districts": 538,
+ "top_inter_district_pairs_Mt": {
+  "Anugul|Odisha -> Jagatsinghapur|Odisha": 24.65,
+  "Pashchimi Singhbhum|Jharkhand -> Purbi Singhbhum|Jharkhand": 11.63,
+  "Sri Potti Sriramulu Nellore|Andhra Pradesh -> Bellary|Karnataka": 11.6,
+  "Dakshin Bastar Dantewada|Chhattisgarh -> Visakhapatnam|Andhra Pradesh": 10.62,
+  "South Goa|Goa -> Bellary|Karnataka": 8.0,
+  "Pakur|Jharkhand -> Murshidabad|West Bengal": 7.06,
+  "Kendujhar|Odisha -> Jajapur|Odisha": 6.38,
+  "Bhadrak|Odisha -> Purbi Singhbhum|Jharkhand": 6.34,
+  "Dakshin Bastar Dantewada|Chhattisgarh -> Bastar|Chhattisgarh": 6.24,
+  "Rayagada|Odisha -> Jagatsinghapur|Odisha": 6.01
+ },
+ "top_origin_districts_Mt": {
+  "Anugul|Odisha": 51.87,
+  "Kendujhar|Odisha": 45.99,
+  "Jharsuguda|Odisha": 37.7,
+  "Sundargarh|Odisha": 37.54,
+  "Kachchh|Gujarat": 26.76,
+  "Hazaribagh|Jharkhand": 26.28,
+  "Dhanbad|Jharkhand": 25.67,
+  "Pashchimi Singhbhum|Jharkhand": 24.95,
+  "Korba|Chhattisgarh": 23.91,
+  "Bhadrak|Odisha": 23.71
+ }
+}
