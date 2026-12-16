@@ -20,7 +20,8 @@ Annual and monthly freight flows between Indian states, split by commodity and m
 3. **Roll forward** state totals month by month with seasonal × recent-growth and pooled methods (`pravah.models.seasonal`).
 4. **Downscale** to districts from a mixture of proxies (population, industry, mines, rail sidings, power plants), reported as ranges.
 5. **Assign** district road flows to shortest paths on the OSM motorway, trunk and primary network and compare with FASTag plaza counts.
-6. **Scenario vs reference.** 4,000 Monte Carlo draws over cost reduction (10–25%), mode response and value density for the Western DFC corridor.
+6. **Route spread (E18b).** Edge times perturbed with lognormal noise (σ = 0.3, 4 draws) and loads averaged, so flow spreads over near-equal routes.
+7. **Scenario vs reference.** 4,000 Monte Carlo draws over cost reduction (10–25%), mode response and value density for the Western DFC corridor.
 
 ## Evaluation
 
@@ -42,5 +43,6 @@ Planning questions where a national picture of who ships what to whom matters mo
 
 - 29.5% of FY2023-24 inter-state road value is booked to "Other Territory" with no destination state.
 - 35% of plazas (by count) are not yet geocoded.
+- Plaza fit is modest: held-out log correlation 0.34 with route spread (E18b), 0.27 with all-or-nothing assignment (E18).
 - Uncertainty ranges have not been checked for empirical coverage.
 - Rail reconstruction for a target year uses that year's published totals. Only the past-only trials (E23 in the evidence run) test true prediction.

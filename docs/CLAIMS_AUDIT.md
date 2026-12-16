@@ -24,5 +24,20 @@ Labels: **REAL** = public data, held out · **SYNTHETIC** = known-truth test · 
 ## Not yet supported (do not claim)
 
 - **80% coverage of uncertainty bands.** No output reports empirical coverage. The form now says "uncertainty ranges", not "80% ranges".
-- **Plaza improvement.** The held-out plaza correlation (0.29) has not been improved in this revision. Any later attempt must be a new experiment with its own output file.
 - **Real-time sync.** Shown only on labelled synthetic ULIP-style feeds (`../data/synthetic/ulip/`, every row `synthetic=True`). Live feeds need ULIP/NTDR access.
+
+## Plaza fit improvement attempt (E18b, 16 Dec 2026)
+
+New experiment `python -m pravah.experiments.plaza_improvement`, output `outputs/plaza_improvement.json`. E18, its gate and its frozen output are unchanged. Label: **REAL** (held-out FASTag plazas, FY2023-24). Baseline reproduced exactly: seed-0 log correlation 0.2924 on 93 of 142 test plazas.
+
+Rule fixed before running: adopt a variant only if mean held-out log correlation over five random 70/30 splits (seeds 0-4) rises by at least 0.03 and mean CPC does not fall. A leave-one-region-out check was added after the first results, because random splits let regional coefficients learn from neighbours of the test plazas.
+
+| Variant (target: heavy trucks) | Random splits: log corr | CPC | Leave-one-region-out: log corr | CPC | Decision |
+|---|---|---|---|---|---|
+| V0 baseline (E18 method) | 0.2674 | 0.6330 | 0.2725 | 0.6272 | reference |
+| V1 route spread, lognormal edge-time noise σ = 0.3, 4 draws | **0.3366** | 0.6428 | **0.3118** | 0.6338 | **adopted as E18b result**: gains hold out of region and add no fitted parameters |
+| V2 regional value density (6 NNLS coefficients) | 0.4132 | 0.6503 | 0.3047 | 0.6337 | not adopted: most of the gain vanishes out of region; North, Northeast and Central coefficients fit to zero, which is not physical |
+| V3 = V1 + V2 | 0.4287 | 0.6630 | 0.3027 | 0.6448 | not adopted, same reason as V2 |
+| Target heavy + 2-axle trucks (V0 routing) | 0.2932 | 0.6562 | — | — | not adopted: +0.026, below the rule |
+
+What to say: *held-out plaza log correlation improves from 0.27 to 0.34 (mean of five splits) and from 0.27 to 0.31 when whole regions are held out, by spreading flow over near-equal routes.* Do not quote the regional-calibration numbers as an improvement.

@@ -1,0 +1,382 @@
+{
+ "label": "REAL (held-out plazas, FY 2023-24)",
+ "rule": "adopt only if mean held-out log correlation over seeds 0-4 rises >= 0.03 vs V0 heavy AND mean CPC does not fall",
+ "draws": 4,
+ "sigmas": [
+  0.3
+ ],
+ "regions": {
+  "North": [
+   "Chandigarh",
+   "Delhi",
+   "Haryana",
+   "Himachal Pradesh",
+   "Jammu & Kashmir",
+   "Punjab",
+   "Rajasthan",
+   "Uttarakhand",
+   "Uttar Pradesh"
+  ],
+  "East": [
+   "Bihar",
+   "Jharkhand",
+   "Odisha",
+   "West Bengal",
+   "Sikkim"
+  ],
+  "Northeast": [
+   "Arunachal Pradesh",
+   "Assam",
+   "Manipur",
+   "Meghalaya",
+   "Mizoram",
+   "Nagaland",
+   "Tripura"
+  ],
+  "Central": [
+   "Chhattisgarh",
+   "Madhya Pradesh"
+  ],
+  "West": [
+   "Goa",
+   "Gujarat",
+   "Maharashtra"
+  ],
+  "South": [
+   "Andhra Pradesh",
+   "Karnataka",
+   "Kerala",
+   "Puducherry",
+   "Tamil Nadu",
+   "Telangana"
+  ]
+ },
+ "results": [
+  {
+   "target": "heavy",
+   "variant": "V0 baseline",
+   "sigma": 0.0,
+   "regional": false,
+   "seed0": {
+    "logcorr": 0.29243831803129766,
+    "cpc": 0.6142318471108696,
+    "wape": 0.7446488079385157,
+    "positive_load_test": 93,
+    "test": 142
+   },
+   "mean_logcorr": 0.2674,
+   "sd_logcorr": 0.0628,
+   "mean_cpc": 0.633,
+   "mean_wape": 0.74,
+   "spatial_leave_one_region_out": {
+    "by_region": [
+     {
+      "region": "North",
+      "plazas": 199,
+      "positive_load": 133,
+      "logcorr": 0.1265,
+      "cpc": 0.5669
+     },
+     {
+      "region": "East",
+      "plazas": 62,
+      "positive_load": 43,
+      "logcorr": 0.1757,
+      "cpc": 0.6567
+     },
+     {
+      "region": "Central",
+      "plazas": 58,
+      "positive_load": 46,
+      "logcorr": 0.3811,
+      "cpc": 0.6256
+     },
+     {
+      "region": "West",
+      "plazas": 69,
+      "positive_load": 40,
+      "logcorr": 0.3374,
+      "cpc": 0.5899
+     },
+     {
+      "region": "South",
+      "plazas": 145,
+      "positive_load": 100,
+      "logcorr": 0.3419,
+      "cpc": 0.6971
+     }
+    ],
+    "mean_logcorr": 0.2725,
+    "mean_cpc": 0.6272
+   },
+   "delta_logcorr_vs_E18": 0.0,
+   "delta_cpc_vs_E18": 0.0,
+   "passes_rule": false
+  },
+  {
+   "target": "heavy",
+   "variant": "V2 regional",
+   "sigma": 0.0,
+   "regional": true,
+   "seed0": {
+    "logcorr": 0.4588588739790618,
+    "cpc": 0.6364404756013855,
+    "wape": 0.706045021056058,
+    "positive_load_test": 87,
+    "test": 142
+   },
+   "mean_logcorr": 0.4132,
+   "sd_logcorr": 0.0815,
+   "mean_cpc": 0.6503,
+   "mean_wape": 0.7083,
+   "spatial_leave_one_region_out": {
+    "by_region": [
+     {
+      "region": "North",
+      "plazas": 199,
+      "positive_load": 133,
+      "logcorr": 0.1328,
+      "cpc": 0.568
+     },
+     {
+      "region": "East",
+      "plazas": 62,
+      "positive_load": 43,
+      "logcorr": 0.1969,
+      "cpc": 0.7258
+     },
+     {
+      "region": "Central",
+      "plazas": 58,
+      "positive_load": 45,
+      "logcorr": 0.3902,
+      "cpc": 0.6206
+     },
+     {
+      "region": "West",
+      "plazas": 69,
+      "positive_load": 36,
+      "logcorr": 0.2866,
+      "cpc": 0.5626
+     },
+     {
+      "region": "South",
+      "plazas": 145,
+      "positive_load": 87,
+      "logcorr": 0.5172,
+      "cpc": 0.6915
+     }
+    ],
+    "mean_logcorr": 0.3047,
+    "mean_cpc": 0.6337
+   },
+   "delta_logcorr_vs_E18": 0.1458,
+   "delta_cpc_vs_E18": 0.0173,
+   "passes_rule": true
+  },
+  {
+   "target": "heavy",
+   "variant": "V1 spread sigma=0.3",
+   "sigma": 0.3,
+   "regional": false,
+   "seed0": {
+    "logcorr": 0.3029916256763172,
+    "cpc": 0.6203683446615814,
+    "wape": 0.7333479062891982,
+    "positive_load_test": 122,
+    "test": 142
+   },
+   "mean_logcorr": 0.3366,
+   "sd_logcorr": 0.061,
+   "mean_cpc": 0.6428,
+   "mean_wape": 0.7197,
+   "spatial_leave_one_region_out": {
+    "by_region": [
+     {
+      "region": "North",
+      "plazas": 199,
+      "positive_load": 166,
+      "logcorr": 0.1563,
+      "cpc": 0.5653
+     },
+     {
+      "region": "East",
+      "plazas": 62,
+      "positive_load": 53,
+      "logcorr": 0.2594,
+      "cpc": 0.6577
+     },
+     {
+      "region": "Central",
+      "plazas": 58,
+      "positive_load": 54,
+      "logcorr": 0.0953,
+      "cpc": 0.634
+     },
+     {
+      "region": "West",
+      "plazas": 69,
+      "positive_load": 59,
+      "logcorr": 0.5257,
+      "cpc": 0.5986
+     },
+     {
+      "region": "South",
+      "plazas": 145,
+      "positive_load": 124,
+      "logcorr": 0.5221,
+      "cpc": 0.7134
+     }
+    ],
+    "mean_logcorr": 0.3118,
+    "mean_cpc": 0.6338
+   },
+   "delta_logcorr_vs_E18": 0.0692,
+   "delta_cpc_vs_E18": 0.0098,
+   "passes_rule": true
+  },
+  {
+   "target": "heavy",
+   "variant": "V3 spread sigma=0.3 + regional",
+   "sigma": 0.3,
+   "regional": true,
+   "seed0": {
+    "logcorr": 0.4084460218172005,
+    "cpc": 0.6464169128471682,
+    "wape": 0.6912520472239221,
+    "positive_load_test": 115,
+    "test": 142
+   },
+   "mean_logcorr": 0.4287,
+   "sd_logcorr": 0.0244,
+   "mean_cpc": 0.663,
+   "mean_wape": 0.6767,
+   "spatial_leave_one_region_out": {
+    "by_region": [
+     {
+      "region": "North",
+      "plazas": 199,
+      "positive_load": 166,
+      "logcorr": 0.1773,
+      "cpc": 0.5691
+     },
+     {
+      "region": "East",
+      "plazas": 62,
+      "positive_load": 53,
+      "logcorr": 0.241,
+      "cpc": 0.7413
+     },
+     {
+      "region": "Central",
+      "plazas": 58,
+      "positive_load": 54,
+      "logcorr": 0.0867,
+      "cpc": 0.626
+     },
+     {
+      "region": "West",
+      "plazas": 69,
+      "positive_load": 59,
+      "logcorr": 0.4713,
+      "cpc": 0.59
+     },
+     {
+      "region": "South",
+      "plazas": 145,
+      "positive_load": 112,
+      "logcorr": 0.5372,
+      "cpc": 0.6976
+     }
+    ],
+    "mean_logcorr": 0.3027,
+    "mean_cpc": 0.6448
+   },
+   "delta_logcorr_vs_E18": 0.1613,
+   "delta_cpc_vs_E18": 0.03,
+   "passes_rule": true
+  },
+  {
+   "target": "heavy_plus_2axle",
+   "variant": "V0 baseline",
+   "sigma": 0.0,
+   "regional": false,
+   "seed0": {
+    "logcorr": 0.29853628857036085,
+    "cpc": 0.6437236266084214,
+    "wape": 0.6942620959226068,
+    "positive_load_test": 93,
+    "test": 142
+   },
+   "mean_logcorr": 0.2932,
+   "sd_logcorr": 0.0727,
+   "mean_cpc": 0.6562,
+   "mean_wape": 0.6952,
+   "delta_logcorr_vs_E18": 0.0258,
+   "delta_cpc_vs_E18": 0.0232,
+   "passes_rule": false
+  },
+  {
+   "target": "heavy_plus_2axle",
+   "variant": "V2 regional",
+   "sigma": 0.0,
+   "regional": true,
+   "seed0": {
+    "logcorr": 0.4866948831321165,
+    "cpc": 0.6541857595508216,
+    "wape": 0.6747885332181048,
+    "positive_load_test": 87,
+    "test": 142
+   },
+   "mean_logcorr": 0.4332,
+   "sd_logcorr": 0.0894,
+   "mean_cpc": 0.6659,
+   "mean_wape": 0.6764,
+   "delta_logcorr_vs_E18": 0.1658,
+   "delta_cpc_vs_E18": 0.0329,
+   "passes_rule": true
+  },
+  {
+   "target": "heavy_plus_2axle",
+   "variant": "V1 spread sigma=0.3",
+   "sigma": 0.3,
+   "regional": false,
+   "seed0": {
+    "logcorr": 0.29097308924244686,
+    "cpc": 0.6491929292235943,
+    "wape": 0.6843072543742238,
+    "positive_load_test": 122,
+    "test": 142
+   },
+   "mean_logcorr": 0.3245,
+   "sd_logcorr": 0.0645,
+   "mean_cpc": 0.6636,
+   "mean_wape": 0.6796,
+   "delta_logcorr_vs_E18": 0.0571,
+   "delta_cpc_vs_E18": 0.0306,
+   "passes_rule": true
+  },
+  {
+   "target": "heavy_plus_2axle",
+   "variant": "V3 spread sigma=0.3 + regional",
+   "sigma": 0.3,
+   "regional": true,
+   "seed0": {
+    "logcorr": 0.34407654702309987,
+    "cpc": 0.6610945368465055,
+    "wape": 0.6658016458955972,
+    "positive_load_test": 115,
+    "test": 142
+   },
+   "mean_logcorr": 0.3776,
+   "sd_logcorr": 0.042,
+   "mean_cpc": 0.6758,
+   "mean_wape": 0.6517,
+   "delta_logcorr_vs_E18": 0.1102,
+   "delta_cpc_vs_E18": 0.0428,
+   "passes_rule": true
+  }
+ ],
+ "e18_reproduced_seed0_logcorr": 0.2924,
+ "seconds": 1
+}

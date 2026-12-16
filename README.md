@@ -26,6 +26,7 @@ Every number comes from a file in `outputs/` written by the gated evidence run o
 | Coal cross-check: DGCI&S rail vs Ministry of Coal despatch | pair-share CPC **0.7577** | REAL | `outputs/evidence_full.json` (E19) | `python -m pravah.experiments.coal_crosscheck` |
 | District rail OD, held-out states | CPC **0.2078** (population-share baseline 0.049; ceiling with true district totals 0.4677) | REAL | `outputs/evidence_full.json` (E17) | `python -m pravah.experiments.rail_district_test` |
 | Route assignment vs FASTag heavy trucks, held-out plazas | log correlation **0.2924** (93 of 142 sites with positive load) | REAL | `outputs/evidence_full.json` (E18) | `python -m pravah.experiments.road_assignment` |
+| Route assignment with route spread (E18b, new experiment), mean of 5 held-out splits | log correlation **0.3366** vs 0.2674 baseline; 0.3118 vs 0.2725 with whole regions held out | REAL | `outputs/plaza_improvement.json` | `python -m pravah.experiments.plaza_improvement` |
 | Toll plazas located | 882 of 1,360 (64.9%), carrying 71.6% of truck transactions | REAL | `outputs/plaza_geocoding_summary.json` | `python -m pravah.data.ihmcl_clean` |
 | Western DFC vs reference, 4,000 draws | **6.39** Mt/yr diverted (P5 2.65, P95 14.75); corridor CO₂ −3.87% (P5 −8.36%, P95 −1.59%) | SCENARIO | `outputs/scenario_wdfc.json` | `python -m pravah.experiments.scenario_wdfc` |
 
@@ -56,7 +57,7 @@ The code is Apache-2.0. Raw data is **not** in this repository. `data/MANIFEST.c
 
 - **Real-time accuracy.** The real-time path runs only on synthetic feeds (`synthetic=True` on every row). Accuracy figures are all from public releases.
 - **Calibrated uncertainty coverage.** The scenario and district outputs report ranges, but we have not measured how often those ranges contain the truth.
-- **District or plaza precision.** District OD (CPC 0.21) and plaza assignment (log correlation 0.29) are early. We report them because they are the honest baseline to improve on.
+- **District or plaza precision.** District OD (CPC 0.21) and plaza assignment are early. Spreading flow over near-equal routes lifts held-out plaza log correlation from 0.27 to 0.34 (0.31 with whole regions held out); a regional calibration that looked better on random splits did not survive the regional test and is not used. See [CLAIMS_AUDIT.md](docs/CLAIMS_AUDIT.md).
 - **The Western DFC result is not a forecast.** It assumes 100% eligibility and no capacity constraint, as `scenario_wdfc.json` states.
 
 ## Limitations
