@@ -22,3 +22,4 @@ __MACOSX/
 
 # Scratch
 *.tmp.md
+.tmp_stage/

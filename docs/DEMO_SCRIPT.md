@@ -1,19 +1,14 @@
-# Demo script (about 5 minutes)
+# Demo script (2 minutes, screen recording)
 
-Every number on screen comes from a file; say which one if asked.
+Record at 1080p from the live site: https://jayanarayanmenonnettath2024aids.github.io/PRAVAH/
+Every number on screen is read from a file in `outputs/`; the site shows which.
 
-**1. The problem (40 s).** Open `outputs/road_cube_summary.json`. "Two official sources of the same e-way bills disagree: the state-pair matrix sums to ₹103.53 lakh crore, the state totals to ₹104.29. And 29.5% of inter-state value has no destination state. Planners are working from data that does not add up."
+| Time | Screen | Say |
+|---|---|---|
+| 0:00–0:15 | Site hero, then scroll to **The problem** | "India measures freight three ways: rupees on e-way bills, trucks at toll plazas, tonnes on rail. The official tables don't even agree with themselves: ₹103.53 versus ₹104.29 lakh crore, and 29.5% of inter-state value has no destination." |
+| 0:15–0:45 | **Held-out results** cards and the rail chart | "PRAVAH audits the sources, then rebuilds the flow table from published totals. On rail data it never saw, it scores 0.847 against 0.678 for a World Bank-style gravity model. On roads, 0.944 against 0.870. One month ahead, state e-way bill value is off by 3%, against 9% for last year's figure. Each card is tagged REAL: public data, held out." |
+| 0:45–1:20 | Click **Open the corridor planner**; drag *Rail cost reduction* from 15% to 25%; point at the shaded band | "This is the Western DFC scenario against the reference. Cut rail cost and freight shifts. The shaded band is the 5th to 95th percentile over 4,000 draws. It's a range, and it's labelled SCENARIO because it assumes full eligibility and no capacity limit." |
+| 1:20–1:40 | Back to site, **Every number is a gated check** | "One command rebuilds every result, hashes all 1,069 raw files and fails if any number drifts. 25 steps, all passing, 435 seconds on a laptop." |
+| 1:40–2:00 | **Real-time path**, then **What we do not claim** | "Today this runs on public releases. GSTN, NETC, FOIS and the National Transport Data Repository already hold these streams live; PRAVAH takes them once connected, shown today on labelled synthetic feeds. And we list what we don't claim, including our weakest numbers." |
 
-**2. The audit (40 s).** Open `outputs/EVIDENCE_FULL.md`, row E2. "Where the sources are clean they agree almost perfectly: log correlation 0.9996. PRAVAH flags the rest. In FY2022-23 just two inter-state cells held 77% of the matched value in dispute."
-
-**3. The ledger works on held-out data (60 s).** Show `docs/figures/rail_cpc_by_method.png`. "Rail, FY2024-25, 1,049.5 million tonnes. We hide the interior of the table and rebuild it from published totals. PRAVAH gets CPC 0.847; a World Bank-style gravity model gets 0.678." Then E1/E9: "Road, FY23 to FY24: 0.944 vs 0.870."
-
-**4. It keeps up month to month (40 s).** Show `docs/figures/monthly_wape_by_method.png`. "One month ahead, state e-way bill value is off by 3.0%, against 9.0% for same-month-last-year. Forecasts in `outputs/preregistered/` were issued before the actuals came out."
-
-**5. Scenario vs reference (60 s).** Open `outputs/PRAVAH_Planner.html` and move the cost-reduction slider. Show `docs/figures/wdfc_scenario_range.png`. "Median 6.4 million tonnes a year shift to the Western DFC, range 2.6 to 14.7. This assumes every eligible shipment can move and no capacity limit, so it is a potential, not a forecast."
-
-**6. What is real-time and what is not (30 s).** "Our accuracy numbers come from public monthly and annual releases. GSTN, NETC, FOIS and the NTDR hold the same streams in real time; PRAVAH's inputs take them once connected. Today we show that path only on synthetic feeds, labelled as such."
-
-**7. Reproduce it (30 s).** Run `uv run --locked python -m pytest -q tests/test_smoke.py`, then show the top of `outputs/EVIDENCE_FULL.md`: "435 seconds on a laptop, 1,069 raw files hashed, every check passes."
-
-**If asked about weaknesses:** district OD CPC is 0.21 (ceiling 0.47 with perfect district totals) and plaza log correlation is 0.29. Both are early, and both are reported in the README.
+Tips: hide the bookmarks bar, zoom the browser to 110%, keep the cursor still while talking about a number.
