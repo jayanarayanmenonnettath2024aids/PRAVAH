@@ -10,6 +10,8 @@ India measures freight in three different ways: e-way bills record value in rupe
 
 Today it runs on public releases. The institutions that would deploy it (GSTN, NPCI/IHMCL, CRIS FOIS through ULIP, and the National Transport Data Repository under ITLA) already hold the same streams in real time, and PRAVAH's inputs are designed to take those feeds once connected. Until then the real-time path is shown only on **labelled synthetic** ULIP-style feeds.
 
+**Where PRAVAH fits.** PRAVAH is not another freight model competing with survey-based or academic platforms. It is the audited layer those models need: it checks India's official freight releases against each other, reconciles them without contradicting published totals, and publishes every number with a held-out check. Any freight model can calibrate to its ledger.
+
 Each result below carries one of three labels: **REAL** (public data, held out), **SYNTHETIC** (known-truth test) or **SCENARIO** (assumed parameters).
 
 ## Results
@@ -57,7 +59,7 @@ The code is Apache-2.0. Raw data is **not** in this repository. `data/MANIFEST.c
 
 - **Real-time accuracy.** The real-time path runs only on synthetic feeds (`synthetic=True` on every row). Accuracy figures are all from public releases.
 - **Calibrated uncertainty coverage.** The scenario and district outputs report ranges, but we have not measured how often those ranges contain the truth.
-- **District or plaza precision.** District OD (CPC 0.21) and plaza assignment are early. Spreading flow over near-equal routes lifts held-out plaza log correlation from 0.27 to 0.34 (0.31 with whole regions held out); a regional calibration that looked better on random splits did not survive the regional test and is not used. See [CLAIMS_AUDIT.md](docs/CLAIMS_AUDIT.md).
+- **District or plaza precision.** District OD (CPC 0.21) and plaza assignment are early. Spreading flow over near-equal routes lifts held-out plaza log correlation from 0.27 to 0.34 (0.31 with whole regions held out); a regional calibration that looked better on random splits did not survive the regional test and is not used. The district gap is mostly a data gap: with true district totals the same method reaches CPC 0.47, and e-way bills already record origin and destination PIN codes, which GSTN holds. See [CLAIMS_AUDIT.md](docs/CLAIMS_AUDIT.md).
 - **The Western DFC result is not a forecast.** It assumes 100% eligibility and no capacity constraint, as `scenario_wdfc.json` states.
 
 ## Limitations

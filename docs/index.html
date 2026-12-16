@@ -106,7 +106,7 @@
 <header><div class="wrap nav">
   <a class="brand" href="#">PRAVAH<span>.</span></a>
   <nav class="links">
-    <a href="#results">Results</a><a href="#method">Method</a><a href="#evidence">Evidence</a><a href="#realtime">Real-time</a><a href="#limits">Limits</a>
+    <a href="#position">Why PRAVAH</a><a href="#results">Results</a><a href="#method">Method</a><a href="#evidence">Evidence</a><a href="#realtime">Real-time</a><a href="#limits">Limits</a>
     <a class="btn small ghost" href="https://github.com/jayanarayanmenonnettath2024aids/PRAVAH">GitHub</a>
   </nav>
 </div></header>
@@ -162,6 +162,18 @@
       <div class="card"><span class="tag REAL">REAL</span><div class="big">₹103.53 vs ₹104.29</div><p>lakh crore: FY2023-24 e-way bill state-pair matrix vs the same release's state totals.</p></div>
       <div class="card"><span class="tag REAL">REAL</span><div class="big">29.5%</div><p>of inter-state e-way bill value is booked to "Other Territory", with no destination state.</p></div>
       <div class="card"><span class="tag REAL">REAL</span><div class="big">77%</div><p>of matched FY2022-23 inter-state value sits in just two state-pair cells that fail the DGCI&amp;S vs GSTN audit.</p></div>
+    </div>
+  </section>
+
+  <section id="position">
+    <div class="mono">Where PRAVAH fits</div>
+    <h2>Not another freight model. The audited layer that models stand on.</h2>
+    <p class="sub">Freight models, from survey-based national studies to academic platforms, need control totals they can trust. PRAVAH supplies them: it audits India's official releases, reconciles them, and publishes the result with evidence. Any model can calibrate to it.</p>
+    <div class="grid4">
+      <div class="card"><div class="mono" style="color:var(--accent)">01 · Audit before model</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Flags where DGCI&amp;S and GSTN disagree before anything is estimated.</p></div>
+      <div class="card"><div class="mono" style="color:var(--accent)">02 · Never contradicts totals</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Interiors are balanced to published margins; the official numbers stay the official numbers.</p></div>
+      <div class="card"><div class="mono" style="color:var(--accent)">03 · Evidence-gated</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Every headline number is a held-out check with a tolerance; failed attempts are published too.</p></div>
+      <div class="card"><div class="mono" style="color:var(--accent)">04 · Built for the data holders</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Designed to run inside NLDSL/ULIP on the feeds GSTN, NPCI, CRIS and the NTDR already hold.</p></div>
     </div>
   </section>
 
@@ -270,7 +282,7 @@ E12  WDFC median Mt/yr    6.3941  <span class="g">pass</span>
     <h2>What we do not claim.</h2>
     <ul class="limits">
       <li><b>Real-time accuracy.</b> The live path runs only on labelled synthetic feeds; every accuracy number comes from public releases.</li>
-      <li><b>District and plaza precision.</b> District OD CPC is 0.21 (ceiling 0.47 with perfect district totals). Held-out plaza log correlation rose from 0.27 to 0.34 once flow is spread over near-equal routes (0.31 with whole regions held out). A regional calibration scored 0.41 on random splits but fell to 0.30 out of region, so we do not use it.</li>
+      <li><b>District and plaza precision.</b> District OD CPC is 0.21 (ceiling 0.47 with perfect district totals). Held-out plaza log correlation rose from 0.27 to 0.34 once flow is spread over near-equal routes (0.31 with whole regions held out). A regional calibration scored 0.41 on random splits but fell to 0.30 out of region, so we do not use it. The district gap is mostly a data gap: with true district totals the same method reaches 0.47, and e-way bills already record origin and destination PIN codes, which GSTN holds.</li>
       <li><b>Calibrated uncertainty coverage.</b> We report ranges but have not yet measured how often they contain the truth.</li>
       <li><b>The Western DFC figure as a forecast.</b> It assumes full eligibility and no capacity limit.</li>
     </ul>
