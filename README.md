@@ -67,7 +67,7 @@ The code is Apache-2.0. Raw data is **not** in this repository. `data/MANIFEST.c
 - Road flows are in ₹ (e-way bill value), rail and river in tonnes, plazas in vehicles. Converting between them needs value-per-tonne and load assumptions, which are kept explicit and never mixed silently.
 - 29.5% of FY2023-24 inter-state e-way bill value has no destination state ("Other Territory"). The cube carries it as a separate zone rather than spreading it.
 - 35% of plazas (by count) are not yet located.
-- A fresh clone on a clean machine has not been tested end-to-end. CI runs only the tests that need no data.
+- A fresh clone was tested on a clean Linux machine on 16 Dec 2026: `uv sync --locked` takes about 30 s and the data-free tests pass; tests that read the raw snapshot skip with a message until `../data/raw` is in place. The full evidence run on a fresh machine still needs the raw data.
 
 ## Team
 

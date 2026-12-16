@@ -13,6 +13,11 @@ from pravah.experiments.scenario_wdfc import diverted, sample, base
 from pravah.models.seasonal import predict
 from pravah.planner import coefficients
 from pravah import refresh
+from pravah.paths import RAW
+
+# Tests that read the public raw snapshot (not in the repository; see data/MANIFEST.csv)
+needs_raw = pytest.mark.skipif(not (RAW / "dgcis_rail_river_air").exists(),
+                               reason="needs ../data/raw (run scripts/fetch_data.py)")
 
 
 @pytest.mark.parametrize('den', [0.,1e-10])
@@ -74,6 +79,7 @@ def test_column_numbers_are_not_cargo():
     assert parse(sheet,'V').tonnes.tolist()==[17.]
 
 
+@needs_raw
 @pytest.mark.parametrize("fy", YEARS)
 def test_independent_pair_totals(fy):
     table, meta = load(fy)
@@ -101,6 +107,7 @@ def test_do_not_override_known_siding():
         enrich(raw,entries,{"South Goa|Goa"})
 
 
+@needs_raw
 def test_scenario_and_planner_are_consistent():
     pairs=base()
     road,rail,_,eta,*_=sample(pairs)

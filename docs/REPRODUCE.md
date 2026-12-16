@@ -1,6 +1,6 @@
 # Reproducing PRAVAH
 
-> **Honest status.** These steps are the ones the team uses. They have **not** been tested from a fresh clone on a clean machine. CI runs only the data-free tests (`tests/test_smoke.py`, `tests/test_road_assignment.py`). If a step fails, please open an issue with the output.
+> **Status.** Fresh clone tested on a clean Linux machine (Python 3.12, uv) on 16 Dec 2026: `uv sync --locked --inexact` took about 30 s, and `pytest tests/test_smoke.py tests/test_road_assignment.py tests/test_upgrades.py` passes, with the raw-data tests skipped and a message saying why. The full evidence run needs the raw snapshot from step 3. If a step fails, please open an issue with the output.
 
 ## 1. Layout
 
