@@ -115,19 +115,19 @@
   <div class="hero">
     <div>
       <div class="mono">NLDSL DigiTwin Grand Challenge 2026 · Freight Transport Model · Sector A</div>
-      <h1>One ledger for India's freight: <em>what moves, from where, to where.</em></h1>
-      <p class="lede">E-way bills count rupees, FASTag counts trucks, rail, port and coal data count tonnes. PRAVAH audits all of them and reconciles them into a single state × state × commodity × mode ledger, rolled forward monthly and tested on data it never saw.</p>
+      <h1>India's freight model, built on audited data: <em>what moves, from where, to where.</em></h1>
+      <p class="lede">E-way bills count rupees, FASTag counts trucks, rail, port and coal data count tonnes. PRAVAH audits them, reconciles them into one state × state × commodity × mode flow table, routes it on the road network and tests projects against a baseline, all checked on data it never saw.</p>
       <div class="cta">
         <a class="btn primary" href="planner.html">Open the corridor planner →</a>
         <a class="btn ghost" href="#results">See held-out results</a>
       </div>
       <div class="meta"><span><b>25</b> gated evidence steps</span><span><b>1,069</b> raw files hashed</span><span><b>434.9 s</b> full run on a laptop</span></div>
     </div>
-    <div class="heroart" aria-label="Three measurements reconciled into one ledger">
+    <div class="heroart" aria-label="Three data sources audited into one freight model">
       <svg viewBox="0 0 460 312" width="100%" role="img">
         <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#465063"/></marker></defs>
         <g font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.2" fill="#7a8394">
-          <text x="18" y="26">THREE METERS</text><text x="300" y="26">ONE LEDGER</text></g>
+          <text x="18" y="26">THREE DATA SOURCES</text><text x="294" y="26">ONE FREIGHT MODEL</text></g>
         <g font-family="Inter, sans-serif">
           <rect x="18" y="44" width="170" height="70" rx="10" fill="#fff" stroke="#dcd9d1"/>
           <text x="34" y="72" font-size="15" font-weight="600" fill="#1c2230">E-way bills</text>
@@ -146,9 +146,9 @@
           <g stroke="#c2410c" stroke-opacity=".35">
             <path d="M318 130 h102 M318 156 h102 M318 182 h102 M318 208 h102"/><path d="M318 130 v104 M352 130 v104 M386 130 v104 M420 130 v104"/></g>
           <g fill="#c2410c"><rect x="322" y="134" width="26" height="18" opacity=".9"/><rect x="356" y="160" width="26" height="18" opacity=".55"/><rect x="390" y="134" width="26" height="18" opacity=".3"/><rect x="322" y="186" width="26" height="18" opacity=".4"/><rect x="390" y="212" width="26" height="18" opacity=".7"/><rect x="356" y="212" width="26" height="18" opacity=".2"/></g>
-          <text x="369" y="122" text-anchor="middle" font-size="13" font-weight="600" fill="#1c2230">Ledger</text>
-          <text x="369" y="248" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#465063">state×state×commodity×mode</text>
-          <text x="369" y="290" text-anchor="middle" font-size="12" fill="#465063">→ districts · routes · scenarios</text>
+          <text x="369" y="122" text-anchor="middle" font-size="13" font-weight="600" fill="#1c2230">Freight flows</text>
+          <text x="369" y="248" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#465063">OD × commodity × mode</text>
+          <text x="369" y="290" text-anchor="middle" font-size="12" fill="#465063">→ districts · routes · what-ifs</text>
         </g>
       </svg>
     </div>
@@ -203,17 +203,17 @@
 
   <section id="method">
     <div class="mono">Method</div>
-    <h2>Audit first. Reconcile to published margins. Then go finer.</h2>
-    <p class="sub">PRAVAH never invents totals. It fixes what India publishes, fills the interior with balanced estimates, and reports the finer layers as ranges.</p>
+    <h2>A full freight model, anchored to what India publishes.</h2>
+    <p class="sub">Each step of a classic freight model, with one rule: never contradict published totals. Generation comes from published state totals, distribution from 3-D balancing, mode from separate road, rail and river tables, and route from assignment on the national road network.</p>
     <div class="pipe">
       <div class="step"><h4>Audit</h4><p>Compare sources that measure the same thing; flag cells that disagree.</p><code>ledger_audit · coal_crosscheck</code></div>
-      <div class="step hl"><h4>Ledger</h4><p>3-D Furness / IPF to published origin, destination and commodity totals.</p><code>models.distribution</code></div>
+      <div class="step hl"><h4>OD flows</h4><p>Origin × destination × commodity flows by 3-D Furness / IPF to published totals.</p><code>models.distribution</code></div>
       <div class="step"><h4>Roll forward</h4><p>Monthly state totals; forecasts issued before actuals and scored later.</p><code>models.seasonal · preregistered</code></div>
       <div class="step"><h4>Districts</h4><p>Downscaled from proxy mixtures, reported as ranges.</p><code>models.district_ipf</code></div>
-      <div class="step"><h4>Network</h4><p>Routed on the OSM road graph and checked against FASTag plaza counts.</p><code>road_assignment</code></div>
+      <div class="step"><h4>Routes</h4><p>Assigned on the OSM road graph with route spread; checked against FASTag plaza counts.</p><code>road_assignment</code></div>
       <div class="step"><h4>Scenario</h4><p>Western DFC vs reference, 4,000 draws; offline planner.</p><code>scenario_wdfc · planner</code></div>
     </div>
-    <figure style="margin-top:26px"><img src="diagrams/architecture.png" alt="PRAVAH architecture"><figcaption>Architecture. The Ledger is the focal tier; finer layers are constrained to its margins.</figcaption></figure>
+    <figure style="margin-top:26px"><img src="diagrams/architecture.png" alt="PRAVAH architecture"><figcaption>Architecture. The reconciled flow table (Ledger) is the core; district, mode and route layers are constrained to its totals.</figcaption></figure>
   </section>
 
   <section>
