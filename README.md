@@ -10,7 +10,7 @@ India measures freight in three different ways: e-way bills record value in rupe
 
 Today it runs on public releases. The institutions that would deploy it (GSTN, NPCI/IHMCL, CRIS FOIS through ULIP, and the National Transport Data Repository under ITLA) already hold the same streams in real time, and PRAVAH's inputs are designed to take those feeds once connected. Until then the real-time path is shown only on **labelled synthetic** ULIP-style feeds.
 
-**Where PRAVAH fits.** PRAVAH is not another freight model competing with survey-based or academic platforms. It is the audited layer those models need: it checks India's official freight releases against each other, reconciles them without contradicting published totals, and publishes every number with a held-out check. Any freight model can calibrate to its ledger.
+**Why PRAVAH.** PRAVAH is a national freight model: it estimates what moves between places, by which mode and route, and tests projects against a baseline. What sets it apart is the foundation. It audits India's official freight releases against each other and reconciles them before modelling, so its flows never contradict published totals, and every number ships with a held-out check. Its reconciled totals can also anchor other freight models.
 
 Each result below carries one of three labels: **REAL** (public data, held out), **SYNTHETIC** (known-truth test) or **SCENARIO** (assumed parameters).
 
