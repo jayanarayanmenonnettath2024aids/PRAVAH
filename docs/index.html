@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PRAVAH · India's Real-Time Freight Flow Ledger</title>
-<meta name="description" content="PRAVAH audits e-way bill, FASTag, rail, port and coal data and reconciles them into one state × state × commodity × mode freight ledger, tested on held-out data. NLDSL DigiTwin Grand Challenge 2026, Team NOVACORE.">
+<title>PRAVAH · India's Real-Time Freight Flow Model</title>
+<meta name="description" content="PRAVAH audits e-way bill, FASTag, rail, port and coal data and reconciles them into one state × state × commodity × mode freight flow table, tested on held-out data. NLDSL DigiTwin Grand Challenge 2026, Team NOVACORE.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -213,7 +213,7 @@
       <div class="step"><h4>Routes</h4><p>Assigned on the OSM road graph with route spread; checked against FASTag plaza counts.</p><code>road_assignment</code></div>
       <div class="step"><h4>Scenario</h4><p>Western DFC vs reference, 4,000 draws; offline planner.</p><code>scenario_wdfc · planner</code></div>
     </div>
-    <figure style="margin-top:26px"><img src="diagrams/architecture.png" alt="PRAVAH architecture"><figcaption>Architecture. The reconciled flow table (Ledger) is the core; district, mode and route layers are constrained to its totals.</figcaption></figure>
+    <figure style="margin-top:26px"><img src="diagrams/architecture.png" alt="PRAVAH architecture"><figcaption>Architecture: five stages from public data to planning decisions, with the freight model constrained to published totals.</figcaption></figure>
   </section>
 
   <section>
@@ -245,7 +245,7 @@ uv run --locked python -m pravah.evidence --all
 <span class="c"># output (12 Dec 2026)</span>
 E3   rail cube CPC        0.8468  <span class="g">pass</span>
 E1   road back-test CPC   0.9437  <span class="g">pass</span>
-E2   ledger audit corr    0.9996  <span class="g">pass</span>
+E2   source audit corr    0.9996  <span class="g">pass</span>
 E11  monthly WAPE h=1     0.0303  <span class="g">pass</span>
 E12  WDFC median Mt/yr    6.3941  <span class="g">pass</span>
 ...  25 steps · ALL PASS</pre>
@@ -267,7 +267,7 @@ E12  WDFC median Mt/yr    6.3941  <span class="g">pass</span>
   <section id="realtime">
     <div class="mono">Real-time path</div>
     <h2>Built on public releases today. Ready for live feeds.</h2>
-    <p class="sub">The institutions that would run PRAVAH already hold these streams in real time. Its inputs take them at a shorter period without changing the ledger, audit or evidence code.</p>
+    <p class="sub">The institutions that would run PRAVAH already hold these streams in real time. Its inputs take them at a shorter period without changing the model, audit or evidence code.</p>
     <div class="rt">
       <div class="card"><span class="tag REAL">TODAY</span><h4 style="margin:12px 0 0;font-size:18px">Public releases</h4>
         <ul><li>GSTN monthly e-way bill statistics</li><li>DGCI&amp;S annual state-pair tables</li><li>IHMCL monthly FASTag plaza reports</li><li>CEA daily coal, port and waterway statistics</li></ul></div>

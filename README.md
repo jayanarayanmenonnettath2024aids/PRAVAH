@@ -1,4 +1,4 @@
-# PRAVAH: India's Real-Time Freight Flow Ledger
+# PRAVAH: India's Real-Time Freight Flow Model
 
 <!-- After pushing, replace jayanarayanmenonnettath2024aids/PRAVAH with the GitHub path to turn on the badge -->
 [![ci](https://github.com/jayanarayanmenonnettath2024aids/PRAVAH/actions/workflows/ci.yml/badge.svg)](https://github.com/jayanarayanmenonnettath2024aids/PRAVAH/actions/workflows/ci.yml)
@@ -6,7 +6,7 @@
 
 **NLDSL DigiTwin Grand Challenge 2026 · Freight Transport Model, Sector A (Transport Modelling, Demand Forecasting & Network Optimisation) · Team NOVACORE, Sri Eshwar College of Engineering**
 
-India measures freight in three different ways: e-way bills record value in rupees, FASTag records vehicles at toll plazas, and rail, port and coal data record tonnes. None of these alone says what moves from where to where. PRAVAH audits each source and reconciles them into a single **state × state × commodity × mode** ledger. It then rolls that ledger forward month by month, downscales it to districts as ranges, assigns road flows to the toll-plaza network and compares a Western DFC scenario against a reference case.
+India measures freight in three different ways: e-way bills record value in rupees, FASTag records vehicles at toll plazas, and rail, port and coal data record tonnes. None of these alone says what moves from where to where. PRAVAH audits each source and reconciles them into a single **state × state × commodity × mode** flow table. It then rolls that flow table forward month by month, downscales it to districts as ranges, assigns road flows to the toll-plaza network and compares a Western DFC scenario against a reference case.
 
 Today it runs on public releases. The institutions that would deploy it (GSTN, NPCI/IHMCL, CRIS FOIS through ULIP, and the National Transport Data Repository under ITLA) already hold the same streams in real time, and PRAVAH's inputs are designed to take those feeds once connected. Until then the real-time path is shown only on **labelled synthetic** ULIP-style feeds.
 
@@ -22,7 +22,7 @@ Every number comes from a file in `outputs/` written by the gated evidence run o
 |---|---|---|---|---|
 | Rail state×state×commodity recovery, FY2024-25 (1,049.5 Mt): PRAVAH vs World Bank-style gravity | CPC **0.8468** vs 0.6783 | REAL | `outputs/rail_recovery.json` | `python -m pravah.experiments.rail_recovery rail` |
 | Road back-test FY23→FY24, held out: last-year structure vs gravity, published totals | CPC **0.9437** vs 0.8703 | REAL | `outputs/evidence_full.json` (E1/E9) | `python -m pravah.experiments.road_backtest` |
-| Ledger audit: DGCI&S vs GSTN, clean states, FY23 outgoing | log correlation **0.9996**; 2 flagged inter-state cells hold 76.9% of matched value | REAL | `outputs/ledger_audit.json`, `outputs/road_backtest.json` | `python -m pravah.experiments.ledger_audit` |
+| Cross-source audit: DGCI&S vs GSTN, clean states, FY23 outgoing | log correlation **0.9996**; 2 flagged inter-state cells hold 76.9% of matched value | REAL | `outputs/ledger_audit.json`, `outputs/road_backtest.json` | `python -m pravah.experiments.ledger_audit` |
 | FY2023-24 road cube: inter-state value booked to "Other Territory" | **29.5%**; pair matrix ₹103.53 vs state totals ₹104.29 lakh crore | REAL | `outputs/road_cube_summary.json` | `python -m pravah.experiments.road_cube` |
 | Monthly roll-forward of state e-way bill value, 1 month ahead (outgoing) | WAPE **0.0303** vs 0.0898 same-month-last-year | REAL | `outputs/monthly_rollforward.json` | `python -m pravah.experiments.monthly_rollforward` |
 | Coal cross-check: DGCI&S rail vs Ministry of Coal despatch | pair-share CPC **0.7577** | REAL | `outputs/evidence_full.json` (E19) | `python -m pravah.experiments.coal_crosscheck` |

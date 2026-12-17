@@ -1,200 +1,101 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PRAVAH v5 architecture</title>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Noto+Serif:ital@0;1&family=Noto+Sans+KR:wght@400;500;600&family=Noto+Serif+KR:wght@400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --color-paper:   #f5f5f5;   /* white-smoke */
-      --color-ink:     #2d3142;   /* jet-black */
-      --color-muted:   #4f5d75;   /* blue-slate */
-      --color-accent:  #bf4520;   /* burnt-tangerine */
-      --font-sans:     'Geist', system-ui, sans-serif;
-      --font-serif:    'Instrument Serif', 'Noto Serif', 'Noto Serif KR', serif;
-      --font-mono:     'Geist Mono', ui-monospace, monospace;
-    }
+<!doctype html><html><head><meta charset="utf-8"><style>
+:root{--ink:#1c2230;--ink2:#465063;--muted:#7a8394;--line:#d9d5cc;--bg:#f4f3ef;--paper:#fff;--acc:#c2410c;--accs:#fbe9e0;--live:#0f766e;--lives:#dff3ef;--val:#1d4ed8;--vals:#e6edfc}
+*{box-sizing:border-box;margin:0}
+body{width:1400px;background:var(--bg);font-family:Inter,sans-serif;color:var(--ink);padding:34px 38px}
+.top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:18px}
+.kick{font-family:"DejaVu Sans Mono",monospace;font-size:10.5px;letter-spacing:.14em;color:var(--ink2);text-transform:uppercase}
+h1{font-family:"DejaVu Serif",Georgia,serif;font-weight:400;font-size:31px;margin-top:6px;letter-spacing:-.01em}
+h1 em{color:var(--acc);font-style:italic}
+.badges{display:flex;gap:8px}
+.badge{font-size:11px;padding:5px 10px;border-radius:20px;background:var(--paper);border:1px solid var(--line);color:var(--ink2)}
+.badge b{color:var(--ink)}
+.live-lane{display:flex;align-items:center;gap:10px;background:var(--lives);border:1.5px dashed #5eb8a9;border-radius:12px;padding:9px 14px;margin-bottom:12px;font-size:12.5px;color:#134e48}
+.live-lane .lbl{font-family:"DejaVu Sans Mono",monospace;font-size:10px;letter-spacing:.12em;font-weight:700;color:var(--live)}
+.live-lane .pill{background:#fff;border:1px solid #9fd6cc;border-radius:8px;padding:4px 9px;font-weight:600}
+.grid{display:grid;grid-template-columns:1fr 22px 1fr 22px 1.35fr 22px 1.1fr 22px 1fr;align-items:stretch}
+.col{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 12px 10px;display:flex;flex-direction:column;gap:7px}
+.col.core{background:var(--accs);border:1.5px solid var(--acc)}
+.sh{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.num{width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:11.5px;font-weight:700;display:flex;align-items:center;justify-content:center;flex:none}
+.core .num{background:var(--acc)}
+.st{font-weight:700;font-size:14px;line-height:1.15}
+.st small{display:block;font-weight:500;font-size:10.5px;color:var(--muted);margin-top:2px}
+.box{border:1px solid var(--line);border-radius:9px;padding:7px 9px;background:#fbfaf7;font-size:11px;line-height:1.35;color:var(--ink2)}
+.box b{display:block;color:var(--ink);font-size:12px;margin-bottom:1px}
+.core .box{background:#fff;border-color:#f0c9b6}
+.box.live{border:1.3px dashed #5eb8a9;background:var(--lives)}
+.unit{display:inline-block;font-family:"DejaVu Sans Mono",monospace;font-size:9.5px;font-weight:700;padding:1px 6px;border-radius:5px;margin-right:4px;vertical-align:1px}
+.u1{background:#e6edfc;color:#1d4ed8}.u2{background:#fdecd8;color:#9a3412}.u3{background:#e3f1e6;color:#166534}.u4{background:#ede9fe;color:#5b21b6}
+.arrow{display:flex;align-items:center;justify-content:center;color:var(--acc);font-size:20px;font-weight:700}
+.chain{display:flex;flex-direction:column;gap:5px}
+.chain .box{position:relative}
+.chain .box:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-13px;transform:translateX(-50%);color:var(--acc);font-size:12px;font-weight:700;background:var(--accs);line-height:1;padding:0 2px}
+.users{font-size:11px;color:var(--ink2);line-height:1.45;border-top:1px dashed var(--line);padding-top:6px;margin-top:auto}
+.users b{color:var(--ink)}
+.loop{margin-top:12px;display:grid;grid-template-columns:1.25fr 1fr;gap:12px}
+.lp{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:12px;color:var(--ink2);display:flex;gap:12px;align-items:center}
+.lp .ic{font-size:22px;color:var(--acc);font-weight:700}
+.lp b{color:var(--ink)}
+.ev{background:var(--ink);color:#e6e8ee;border-color:var(--ink)}
+.ev b{color:#fff}.ev .ic{color:#86efac}
+.ev .k{color:#86efac;font-weight:700}
+.legend{display:flex;gap:14px;margin-top:10px;font-size:10.5px;color:var(--muted);align-items:center}
+.sw{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+</style></head><body>
+<div class="top">
+ <div><div class="kick">PRAVAH · Architecture · Team NOVACORE · FTM26-1190</div>
+ <h1>India's real-time freight flow model: <em>from public data to planning decisions</em></h1></div>
+ <div class="badges"><span class="badge"><b>735</b> district zones</span><span class="badge"><b>90</b> + <b>44</b> HS chapters</span><span class="badge"><b>368,800 km</b> road graph</span><span class="badge"><b>3</b> modes</span></div>
+</div>
 
-    body {
-      font-family: var(--font-sans);
-      background: var(--color-paper);
-      color: var(--color-ink);
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 3rem 2rem;
-    }
+<div class="live-lane"><span class="lbl">REAL-TIME PATH</span><span class="pill">ULIP APIs · FASTag · FOIS rakes · Vahan · e-way bill</span><span class="pill">LDB container tracking</span><span class="pill">NTDR (ITLA)</span><span class="pill">CEA daily coal</span><span style="margin-left:auto">same interfaces as public releases · labelled replay until access is granted</span></div>
 
-    .frame { max-width: 1320px; width: 100%; }
-    /* The SVG holds its readable width (min-width == the viewBox width, so the
-       type ramp is never silently scaled down). This wrapper lets a narrow
-       screen scroll the diagram instead of the whole page. */
-    .diagram-container { width: 100%; overflow-x: auto; }
-
-    .eyebrow {
-      font-family: var(--font-mono);
-      font-size: 0.66rem;
-      font-weight: 500;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--color-muted);
-      margin-bottom: 0.5rem;
-    }
-
-    h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
-      font-weight: 400;
-      letter-spacing: -0.02em;
-      line-height: 1.15;
-      color: var(--color-ink);
-      margin-bottom: 1.5rem;
-    }
-
-    svg { width: 100%; min-width: 1280px; display: block; }
-    /* Paper has no scrollbar, so the local scroller would clip instead of
-       scroll. Let the diagram scale down to the sheet: smaller but whole
-       beats sharp but cut off. Must come after the svg rule above - a media
-       query adds no specificity, so a later plain rule would win. */
-    @media print {
-      .diagram-container { overflow-x: visible; }
-      svg { min-width: 0; }
-    }
-  </style>
-</head>
-<body>
-  <div class="frame">
-    <p class="eyebrow">Architecture · PRAVAH v5 · 10 Dec 2026</p>
-    <h1>Ledger reconciles what India publishes; Lens models what it doesn't</h1>
-
-    <!-- Replace pravah-arch with a unique slug for this diagram before export. -->
-    <div class="diagram-container">
-      <svg viewBox="0 0 1280 580" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pravah-arch-title pravah-arch-desc">
-        <title id="pravah-arch-title">PRAVAH v5 two-tier architecture</title>
-        <desc id="pravah-arch-desc">Official freight releases are ingested and reconciled into an exact Tier 1 ledger, which constrains a Tier 2 behavioural lens; both are scored by a held-out bench and feed scenarios, the optimiser and the planner app.</desc>
-        <defs>
-          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
-          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
-          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
-
-          <!-- OPTIONAL: dot-pattern background. Uncomment the <pattern> and the second <rect> below if you want the dotted paper look. -->
-          <!--
-          <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-            <circle cx="1" cy="1" r="0.9" fill="rgba(45,49,66,0.10)"/>
-          </pattern>
-          -->
-        </defs>
-
-        <rect width="100%" height="100%" fill="#f5f5f5"/>
-        <!-- <rect width="100%" height="100%" fill="url(#dots)" opacity="0.55"/> -->
-
-        <rect x="24" y="64" width="432" height="392" rx="8" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <rect x="40" y="68" width="40" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="60.0" y="77" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.14em">DATA</text>
-        <rect x="476" y="64" width="568" height="392" rx="8" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <rect x="492" y="68" width="76" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="530.0" y="77" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.14em">MODEL CORE</text>
-        <path d="M216,148 H256" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M432,148 H496" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M688,148 H728" fill="none" stroke="#bf4520" stroke-width="1.6" marker-end="url(#arrow-accent)"/>
-        <path d="M920,148 H1076" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M656,192 V336" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M768,192 V336" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M888,192 V336" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M1024,384 H1128 Q1136,384 1136,376 V192" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M712,432 V472 Q712,480 720,480 H1184 Q1192,480 1192,472 V192" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
-        <path d="M216,384 H336 Q344,384 344,376 V192" fill="none" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
-        <rect x="963.3" y="128" width="69.4" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="998" y="137" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.06em">DISTRICT OD</text>
-        <rect x="597.8" y="259" width="53.2" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="646" y="268" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="end" letter-spacing="0.06em">RECOVERY</text>
-        <rect x="773.0" y="259" width="58.6" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="778" y="268" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="start" letter-spacing="0.06em">GEH · TLD</text>
-        <rect x="893.0" y="259" width="58.6" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="898" y="268" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="start" letter-spacing="0.06em">GRADIENTS</text>
-        <rect x="1056.2" y="281" width="74.8" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="1126" y="290" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="end" letter-spacing="0.06em">VS REFERENCE</text>
-        <rect x="920.7" y="460" width="58.6" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="950" y="469" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.06em">SCORECARD</text>
-        <rect x="254.8" y="364" width="42.4" height="12" rx="2" fill="#f5f5f5"/>
-        <text x="276" y="373" fill="#5a6580" font-size="8" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.06em">EVENTS</text>
-        <rect x="40" y="104" width="176" height="88" rx="6" fill="#f5f5f5"/>
-        <rect x="40" y="104" width="176" height="88" rx="6" fill="rgba(79,93,117,0.10)" stroke="#5a6580" stroke-width="1"/>
-        <rect x="48" y="112" width="53.6" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="74.8" y="121" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">OFFICIAL</text>
-        <text x="128.0" y="150.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Official releases</text>
-        <text x="128.0" y="166.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">DGCI&amp;S · GST · IHMCL</text>
-        <text x="128.0" y="178.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">rail · ports · portal</text>
-        <rect x="256" y="104" width="176" height="88" rx="6" fill="#f5f5f5"/>
-        <rect x="256" y="104" width="176" height="88" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="264" y="112" width="53.6" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="290.8" y="121" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">PIPELINE</text>
-        <text x="344.0" y="150.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Ingest + reconcile</text>
-        <text x="344.0" y="166.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">DuckDB · Parquet · DVC</text>
-        <text x="344.0" y="178.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">quarantine · OT zone</text>
-        <rect x="496" y="104" width="192" height="88" rx="6" fill="#f5f5f5"/>
-        <rect x="496" y="104" width="192" height="88" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <rect x="504" y="112" width="43.2" height="12" rx="2" fill="none" stroke="#bf4520" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="525.6" y="121" fill="#bf4520" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">TIER 1</text>
-        <text x="592.0" y="150.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Ledger</text>
-        <text x="592.0" y="166.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">IPF to published margins</text>
-        <text x="592.0" y="178.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">MC bands · seconds</text>
-        <rect x="728" y="104" width="192" height="88" rx="6" fill="#f5f5f5"/>
-        <rect x="728" y="104" width="192" height="88" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="736" y="112" width="43.2" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="757.6" y="121" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">TIER 2</text>
-        <text x="824.0" y="150.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Lens</text>
-        <text x="824.0" y="166.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">district downscale · modes</text>
-        <text x="824.0" y="178.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">PyTorch · Sinkhorn layer</text>
-        <rect x="1076" y="104" width="176" height="88" rx="6" fill="#f5f5f5"/>
-        <rect x="1076" y="104" width="176" height="88" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="1084" y="112" width="27.6" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="1097.8" y="121" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">APP</text>
-        <text x="1164.0" y="150.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">PRAVAH app</text>
-        <text x="1164.0" y="166.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">planner console · 3D twin</text>
-        <text x="1164.0" y="178.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">analyst · MCP · OMX</text>
-        <rect x="40" y="336" width="176" height="96" rx="6" fill="#f5f5f5"/>
-        <rect x="40" y="336" width="176" height="96" rx="6" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.20)" stroke-width="1" stroke-dasharray="4,3"/>
-        <rect x="48" y="344" width="32.8" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="64.4" y="353" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">LIVE</text>
-        <text x="128.0" y="386.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Live garnish</text>
-        <text x="128.0" y="402.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">SACHET · CEA coal</text>
-        <text x="128.0" y="414.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">ULIP simulator</text>
-        <rect x="616" y="336" width="192" height="96" rx="6" fill="#f5f5f5"/>
-        <rect x="616" y="336" width="192" height="96" rx="6" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <rect x="624" y="344" width="38.0" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="643.0" y="353" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">BENCH</text>
-        <text x="712.0" y="386.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Bench</text>
-        <text x="712.0" y="402.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">held-out cubes · plazas</text>
-        <text x="712.0" y="414.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">TAG-style report</text>
-        <rect x="848" y="336" width="176" height="96" rx="6" fill="#f5f5f5"/>
-        <rect x="848" y="336" width="176" height="96" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
-        <rect x="856" y="344" width="43.2" height="12" rx="2" fill="none" stroke="#4f5d75" stroke-opacity="0.6" stroke-width="0.8"/>
-        <text x="877.6" y="353" fill="#4f5d75" font-size="7" font-family="Geist Mono, monospace" text-anchor="middle" letter-spacing="0.08em">LEVERS</text>
-        <text x="936.0" y="386.0" fill="#2d3142" font-size="12" font-weight="600" font-family="Geist, sans-serif" text-anchor="middle">Scenario + optimiser</text>
-        <text x="936.0" y="402.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">policy gradients</text>
-        <text x="936.0" y="414.0" fill="#4f5d75" font-size="9" font-family="Geist Mono, monospace" text-anchor="middle">HiGHS MILP · VoD</text>
-        <line x1="24" y1="508" x2="1256" y2="508" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
-        <text x="24" y="532" fill="#4f5d75" font-size="8" font-family="Geist Mono, monospace" letter-spacing="0.14em">LEGEND</text>
-        <rect x="100" y="524" width="16" height="10" rx="2" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
-        <text x="122" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Focal · exact reconciliation</text>
-        <rect x="301.6" y="524" width="16" height="10" rx="2" fill="#fff" stroke="#2d3142" stroke-width="1"/>
-        <text x="323.6" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Compute component</text>
-        <rect x="446.0" y="524" width="16" height="10" rx="2" fill="rgba(45,49,66,0.05)" stroke="#4f5d75" stroke-width="1"/>
-        <text x="468.0" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Validation store</text>
-        <rect x="585.2" y="524" width="16" height="10" rx="2" fill="rgba(79,93,117,0.10)" stroke="#5a6580" stroke-width="1"/>
-        <text x="607.2" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Official input</text>
-        <rect x="714.0" y="524" width="16" height="10" rx="2" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.35)" stroke-width="1" stroke-dasharray="4,3"/>
-        <text x="736.0" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Optional / test harness</text>
-        <line x1="889.6" y1="529" x2="913.6" y2="529" stroke="#bf4520" stroke-width="1.6" marker-end="url(#arrow-accent)"/>
-        <text x="921.6" y="532" fill="#4f5d75" font-size="9" font-family="Geist, sans-serif">Lens constrained to Ledger margins</text>
-
-      </svg>
-    </div>
-    <p style="font-family:var(--font-serif);font-style:italic;color:var(--color-muted);margin-top:1rem;font-size:1.05rem">Measured on the held-out DGCI&amp;S rail cube: margins-first IPF recovers CPC 0.85 vs 0.68 for distance-only gravity (R10).</p>
+<div class="grid">
+ <div class="col"><div class="sh"><div class="num">1</div><div class="st">Data input<small>three units, one store</small></div></div>
+  <div class="box"><b><span class="unit u1">₹</span>Value</b>GSTN monthly e-way bills · DGCI&amp;S state-pair e-way bill tables</div>
+  <div class="box"><b><span class="unit u2">VEH</span>Vehicles</b>IHMCL FASTag counts by plaza and vehicle class</div>
+  <div class="box"><b><span class="unit u3">T</span>Tonnes</b>DGCI&amp;S rail, river, air · coal · major and non-major ports · IWAI</div>
+  <div class="box"><b><span class="unit u4">NET</span>Networks and zones</b>OpenStreetMap roads · stations, sidings, ICDs, ports · population, mines, power plants</div>
+  <div class="box live"><b>Live feeds</b>ULIP · LDB · NTDR</div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="sh"><div class="num">2</div><div class="st">Processing and integration<small>audit before modelling</small></div></div>
+  <div class="box"><b>Ingest and hash</b>Release-calendar refresh engine; SHA-256 manifest of 1,069 files</div>
+  <div class="box"><b>Cross-source audit</b>DGCI&amp;S vs GSTN, rail vs coal despatch; cells off by more than 2× flagged</div>
+  <div class="box"><b>Harmonise</b>States, 735 districts, HS chapters; "Other Territory" kept as its own zone</div>
+  <div class="box"><b>Geocode</b>Stations, sidings and toll plazas snapped to districts and road links</div>
+  <div class="box"><b>Freshness monitor</b>Stale or due releases flagged</div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col core"><div class="sh"><div class="num">3</div><div class="st">Virtual model<small>the freight system, constrained to published totals</small></div></div>
+  <div class="chain">
+   <div class="box"><b>Demand · generation and attraction</b>Published state totals by commodity, rolled forward monthly; district shares from proxy mixtures, with ranges</div>
+   <div class="box"><b>Distribution · origin × destination × commodity</b>3-D Furness balancing to all published margins; seed from last year or a gravity model with commodity trip lengths</div>
+   <div class="box"><b>Mode choice</b>Observed road, rail and waterway tables in the base year; logit on generalised cost for scenarios</div>
+   <div class="box"><b>Route assignment</b>Stochastic shortest paths on the national road graph → loads on every link and toll plaza</div>
   </div>
-</body>
-</html>
+  <div class="box" style="margin-top:4px;background:#fff7f2"><b>Differentiable calibration (JAX)</b>Fits value-per-tonne and payloads jointly to ₹, vehicles and tonnes</div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="sh"><div class="num">4</div><div class="st">Simulation and analytics<small>what if, what next, what's wrong</small></div></div>
+  <div class="box"><b>Scenario engine</b>New corridor, logistics park, tariff, closure vs reference; Monte Carlo ranges</div>
+  <div class="box"><b>Demand forecasting</b>Monthly roll-forward; forecasts issued before actuals, then scored</div>
+  <div class="box"><b>Optimisation</b>Rank rail-shift candidates, bottleneck links, MMLP and ICD sites</div>
+  <div class="box"><b>Modal shares and capacity</b>Mode share by state pair and commodity; link loads against corridor capacity</div>
+  <div class="box live"><b>Corridor monitor</b>Live counts vs expected flows → deviation alerts</div>
+ </div>
+ <div class="arrow">→</div>
+ <div class="col"><div class="sh"><div class="num">5</div><div class="st">Output and decision<small>who acts on it</small></div></div>
+  <div class="box"><b>Corridor planner</b>Offline scenario app with exports</div>
+  <div class="box"><b>AI analyst</b>Plain-language answers from PRAVAH outputs only, with source and range</div>
+  <div class="box"><b>Appraisal packs and alerts</b>OD tables with ranges · Visum / CUBE export</div>
+  <div class="users"><b>ITLA · DPIIT</b> ₹500 cr+ appraisals<br><b>Railways · DFCCIL</b> cargo to target<br><b>MoPSW · IWAI</b> coastal, waterway shift<br><b>States</b> plans without new surveys</div>
+ </div>
+</div>
+
+<div class="loop">
+ <div class="lp"><div class="ic">↺</div><div><b>Stays in sync with reality.</b> Every release and live feed is compared with what the model expected; forecasts are scored when actuals arrive and the gaps feed the next calibration, monthly today and daily on ULIP and NTDR feeds.</div></div>
+ <div class="lp ev"><div class="ic">✓</div><div><b>Evidence gate: 25 held-out checks, one command.</b> Rail flows <span class="k">CPC 0.847</span> vs 0.678 gravity · road year-ahead <span class="k">0.944</span> vs 0.870 · monthly error <span class="k">3.0%</span> vs 9.0%</div></div>
+</div>
+<div class="legend"><span><span class="sw" style="background:#fbe9e0;border:1px solid #c2410c"></span>core freight model</span><span><span class="sw" style="background:#dff3ef;border:1px dashed #5eb8a9"></span>real-time path</span><span><span class="sw" style="background:#fff;border:1px solid #d9d5cc"></span>component</span><span style="margin-left:auto">Open source (Apache-2.0) · github.com/jayanarayanmenonnettath2024aids/PRAVAH</span></div>
+</body></html>

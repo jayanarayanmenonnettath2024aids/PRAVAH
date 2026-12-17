@@ -10,7 +10,7 @@ Interactive version: [diagrams/architecture.html](diagrams/architecture.html). D
 |---|---|---|
 | Sources | `pravah.data.*`, `pravah.refresh` | Parse each public release, hash every raw file, track each source's freshness |
 | Audit | `pravah.experiments.ledger_audit`, `coal_crosscheck`, `plaza_crosscheck` | Compare sources that measure the same thing; flag cells instead of silently trusting either |
-| Ledger | `pravah.models.distribution` (`furness_3d`), `pravah.experiments.road_cube`, `rail_recovery` | Margins-first reconstruction of state × state × commodity × mode cubes |
+| Flow table | `pravah.models.distribution` (`furness_3d`), `pravah.experiments.road_cube`, `rail_recovery` | Margins-first reconstruction of state × state × commodity × mode cubes |
 | Time | `pravah.models.seasonal`, `pravah.experiments.monthly_rollforward`, `preregistered` | Monthly roll-forward; forecasts issued before actuals and scored later |
 | Space | `pravah.models.district_ipf`, `pravah.zones`, `pravah.experiments.rail_district_test` | District downscaling as ranges from proxy mixtures |
 | Network | `pravah.data.road_network`, `pravah.experiments.road_assignment`, `plaza_validation` | OSM road graph, shortest-path assignment, check against FASTag plaza counts |

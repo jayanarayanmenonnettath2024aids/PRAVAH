@@ -1,4 +1,4 @@
-# Model card: PRAVAH freight ledger
+# Model card: PRAVAH freight flow model
 
 ## What it estimates
 
