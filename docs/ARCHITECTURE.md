@@ -25,4 +25,4 @@ Road flows are ₹ (e-way bill value), rail and river are tonnes, plazas are veh
 
 ## How live feeds would plug in
 
-Each source module reads a dated file and records its period. A connected feed (GSTN e-way bill events, NETC plaza transactions, FOIS rakes via ULIP, NTDR) would write the same tables at a shorter period. The ledger, audit and evidence code do not change. Only the synthetic stand-in in `pravah.synth.ulip_feeds` exercises this today.
+Each source module reads a dated file and records its period. A connected feed (GSTN e-way bill events, NETC plaza transactions, FOIS rakes via ULIP, NTDR) would write the same tables at a shorter period. The model, audit and evidence code do not change. Only the synthetic stand-in in `pravah.synth.ulip_feeds` exercises this today.
