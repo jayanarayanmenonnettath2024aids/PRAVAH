@@ -25,7 +25,7 @@ Annual and monthly freight flows between Indian states, split by commodity and m
 
 ## Evaluation
 
-All REAL results are held out: the year, state or plaza being scored is not used to fit. Metrics are CPC (Common Part of Commuters; 1 = identical flow pattern), WAPE and log correlation. The headline numbers and their files are in the README results table and [CLAIMS_AUDIT.md](CLAIMS_AUDIT.md). Every number is a gated check with a tolerance in `outputs/evidence_full.json`.
+REAL results are scored on data not used to fit: reconstruction tests receive the target year's published totals and are scored on the detail they rebuild; monthly forecasts are rolling backtests; cross-publication checks compare related releases. Metrics are CPC (Common Part of Commuters; 1 = identical flow pattern), WAPE and log correlation. The headline numbers and their files are in the README results table and [CLAIMS_AUDIT.md](CLAIMS_AUDIT.md). The evidence run passes 71 gated checks across 25 steps in `outputs/evidence_full.json`.
 
 Forecasts in `outputs/preregistered/` were issued before their actuals were published and are scored with `python -m pravah.experiments.preregistered score` (pooled within-state mean WAPE, 1 month ahead: 0.054327, `evidence_full.json` step "issued").
 
@@ -41,7 +41,7 @@ Planning questions where a national picture of who ships what to whom matters mo
 
 ## Known weaknesses
 
-- 29.5% of FY2023-24 inter-state road value is booked to "Other Territory" with no destination state.
+- 29.5% of FY2023-24 inter-state road value is booked to "Other Territory" at origin or destination.
 - 35% of plazas (by count) are not yet geocoded.
 - Plaza fit is modest: held-out log correlation 0.34 with route spread (E18b), 0.27 with all-or-nothing assignment (E18).
 - Uncertainty ranges have not been checked for empirical coverage.

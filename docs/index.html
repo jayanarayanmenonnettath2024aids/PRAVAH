@@ -160,7 +160,7 @@
     <p class="sub">Each source is official and each is partly right. Nobody reconciles them, so planners work from tables that contradict each other.</p>
     <div class="grid3">
       <div class="card"><span class="tag REAL">REAL</span><div class="big">₹103.53 vs ₹104.29</div><p>lakh crore: FY2023-24 e-way bill state-pair matrix vs the same release's state totals.</p></div>
-      <div class="card"><span class="tag REAL">REAL</span><div class="big">29.5%</div><p>of inter-state e-way bill value is booked to "Other Territory", with no destination state.</p></div>
+      <div class="card"><span class="tag REAL">REAL</span><div class="big">29.5%</div><p>of inter-state e-way bill value is booked to "Other Territory" at origin or destination.</p></div>
       <div class="card"><span class="tag REAL">REAL</span><div class="big">77%</div><p>of matched FY2022-23 inter-state value sits in just two state-pair cells that fail the DGCI&amp;S vs GSTN audit.</p></div>
     </div>
   </section>
@@ -168,11 +168,11 @@
   <section id="position">
     <div class="mono">Why PRAVAH</div>
     <h2>A national freight model that audits its own data first.</h2>
-    <p class="sub">PRAVAH estimates what freight moves between places, by which mode and route, and tests projects against a baseline. What sets it apart is the foundation: it audits and reconciles India's official releases before modelling, so its flows never contradict published totals, and its reconciled totals can also anchor other models.</p>
+    <p class="sub">PRAVAH estimates what freight moves between places, by which mode and route, and tests projects against a baseline. What sets it apart is the foundation: it audits and reconciles India's official releases before modelling, so its flows stay consistent with published totals, with every adjustment logged, and its reconciled totals can also anchor other models.</p>
     <div class="grid4">
       <div class="card"><div class="mono" style="color:var(--accent)">01 · Audit before model</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Flags where DGCI&amp;S and GSTN disagree before anything is estimated.</p></div>
       <div class="card"><div class="mono" style="color:var(--accent)">02 · Never contradicts totals</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Interiors are balanced to published margins; the official numbers stay the official numbers.</p></div>
-      <div class="card"><div class="mono" style="color:var(--accent)">03 · Evidence-gated</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Every headline number is a held-out check with a tolerance; failed attempts are published too.</p></div>
+      <div class="card"><div class="mono" style="color:var(--accent)">03 · Evidence-gated</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Every headline number is tied to a gated check with a tolerance; failed attempts are published too.</p></div>
       <div class="card"><div class="mono" style="color:var(--accent)">04 · Built for the data holders</div><p style="margin:10px 0 0;color:var(--ink2);font-size:15px">Designed to run inside NLDSL/ULIP on the feeds GSTN, NPCI, CRIS and the NTDR already hold.</p></div>
     </div>
   </section>
@@ -182,13 +182,13 @@
     <h2>Tested on data the model never saw.</h2>
     <p class="sub">Every figure is read from an output file and checked against a stated tolerance in the evidence run. Labels say what kind of number it is: <span class="tag REAL">REAL</span> public data, held out · <span class="tag SCENARIO">SCENARIO</span> assumed parameters · <span class="tag SYNTHETIC">SYNTHETIC</span> known-truth test.</p>
     <div class="grid4">
-      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">0.847</div><div class="k">Rail state×state×commodity recovery, FY2024-25, 1,049.5 Mt (CPC)</div>
-        <div class="bars"><div class="bar us"><span>PRAVAH</span><i style="width:84.7%"></i><b>0.847</b></div><div class="bar"><span>Gravity</span><i style="width:67.8%"></i><b>0.678</b></div></div>
+      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">0.833</div><div class="k">Rail commodity detail of every state pair, FY2024-25 inter-state, 1,049.5 Mt, rebuilt from published totals (CPC)</div>
+        <div class="bars"><div class="bar us"><span>PRAVAH</span><i style="width:83.3%"></i><b>0.833</b></div><div class="bar"><span>Gravity</span><i style="width:67.8%"></i><b>0.678</b></div></div>
         <div class="src">rail_recovery.json</div></div>
-      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">0.944</div><div class="k">Road back-test FY23 → FY24, published totals (CPC)</div>
+      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">0.944</div><div class="k">Road table FY24 rebuilt from FY23 structure and FY24 published totals (CPC)</div>
         <div class="bars"><div class="bar us"><span>PRAVAH</span><i style="width:94.4%"></i><b>0.944</b></div><div class="bar"><span>Gravity</span><i style="width:87.0%"></i><b>0.870</b></div></div>
         <div class="src">evidence_full.json · E1/E9</div></div>
-      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">3.0%</div><div class="k">Error one month ahead on state e-way bill value (WAPE, lower is better)</div>
+      <div class="card kpi"><span class="tag REAL">REAL</span><div class="v">3.0%</div><div class="k">Median monthly error one month ahead on state e-way bill value, 43 backtests (WAPE, lower is better)</div>
         <div class="bars"><div class="bar us"><span>PRAVAH</span><i style="width:33.7%"></i><b>3.0%</b></div><div class="bar"><span>Last year</span><i style="width:100%"></i><b>9.0%</b></div></div>
         <div class="src">monthly_rollforward.json</div></div>
       <div class="card kpi"><span class="tag SCENARIO">SCENARIO</span><div class="v">6.4 Mt</div><div class="k">per year shifting to the Western DFC (P5 2.6, P95 14.7), 4,000 draws</div>
@@ -196,15 +196,15 @@
         <div class="src">scenario_wdfc.json</div></div>
     </div>
     <div class="grid2" style="margin-top:22px">
-      <figure><img src="figures/rail_cpc_by_method.png" alt="Rail CPC by method"><figcaption>Margins-first 3-D Furness beats every gravity variant on the held-out FY2024-25 rail table.</figcaption></figure>
-      <figure><img src="figures/monthly_wape_by_method.png" alt="Monthly WAPE by method"><figcaption>Seasonal × recent-growth roll-forward cuts one-month-ahead error to about a third of the naive baselines.</figcaption></figure>
+      <figure><img src="figures/rail_cpc_by_method.png" alt="Rail CPC by method"><figcaption>Margins-first 3-D Furness (0.833) beats every gravity variant and the proportional split when rebuilding the FY2024-25 rail commodity detail from published totals; E5 uses target-derived trip lengths and is shown for reference only.</figcaption></figure>
+      <figure><img src="figures/monthly_wape_by_method.png" alt="Monthly WAPE by method"><figcaption>Seasonal × recent-growth roll-forward cuts one-month-ahead error to about a third of the same-month-last-year baseline.</figcaption></figure>
     </div>
   </section>
 
   <section id="method">
     <div class="mono">Method</div>
     <h2>A full freight model, anchored to what India publishes.</h2>
-    <p class="sub">Each step of a classic freight model, with one rule: never contradict published totals. Generation comes from published state totals, distribution from 3-D balancing, mode from separate road, rail and river tables, and route from assignment on the national road network.</p>
+    <p class="sub">Each step of a classic freight model, with one rule: stay consistent with published totals and log every adjustment. Generation comes from published state totals, distribution from 3-D balancing, mode from separate road, rail and river tables, and route from assignment on the national road network.</p>
     <div class="pipe">
       <div class="step"><h4>Audit</h4><p>Compare sources that measure the same thing; flag cells that disagree.</p><code>ledger_audit · coal_crosscheck</code></div>
       <div class="step hl"><h4>OD flows</h4><p>Origin × destination × commodity flows by 3-D Furness / IPF to published totals.</p><code>models.distribution</code></div>
@@ -243,18 +243,18 @@ python scripts/fetch_data.py --check
 uv run --locked python -m pravah.evidence --all
 
 <span class="c"># output (12 Dec 2026)</span>
-E3   rail cube CPC        0.8468  <span class="g">pass</span>
-E1   road back-test CPC   0.9437  <span class="g">pass</span>
+E3   rail cube CPC (E3/E5) 0.8326 / 0.8468  <span class="g">pass</span>
+E1   road rebuild CPC     0.9437  <span class="g">pass</span>
 E2   source audit corr    0.9996  <span class="g">pass</span>
 E11  monthly WAPE h=1     0.0303  <span class="g">pass</span>
 E12  WDFC median Mt/yr    6.3941  <span class="g">pass</span>
-...  25 steps · ALL PASS</pre>
+...  25 steps · 71 checks · ALL PASS</pre>
     </div>
     <div style="margin-top:28px">
       <table>
         <tr><th>Claim</th><th>Value</th><th>Label</th><th>Source</th></tr>
-        <tr><td>Rail cube recovery vs World Bank-style gravity</td><td class="num">0.8468 vs 0.6783</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/rail_recovery.json</code></td></tr>
-        <tr><td>Road back-test FY23→FY24 vs gravity</td><td class="num">0.9437 vs 0.8703</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/evidence_full.json</code> E1/E9</td></tr>
+        <tr><td>Rail commodity detail rebuilt from published totals vs World Bank-style gravity</td><td class="num">0.8326 vs 0.6783</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/rail_recovery.json</code></td></tr>
+        <tr><td>Road table FY24 rebuilt from FY23 structure + FY24 totals vs gravity</td><td class="num">0.9437 vs 0.8703</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/evidence_full.json</code> E1/E9</td></tr>
         <tr><td>DGCI&amp;S vs GSTN, clean states, log correlation</td><td class="num">0.9996</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/ledger_audit.json</code></td></tr>
         <tr><td>Coal: DGCI&amp;S rail vs Ministry of Coal despatch</td><td class="num">0.7577</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/evidence_full.json</code> E19</td></tr>
         <tr><td>Monthly roll-forward, 1 month ahead (outgoing)</td><td class="num">0.0303 vs 0.0898</td><td><span class="tag REAL">REAL</span></td><td><code>outputs/monthly_rollforward.json</code></td></tr>

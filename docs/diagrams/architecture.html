@@ -48,7 +48,7 @@ h1 em{color:var(--acc);font-style:italic}
  <div class="badges"><span class="badge"><b>735</b> district zones</span><span class="badge"><b>90</b> + <b>44</b> HS chapters</span><span class="badge"><b>368,800 km</b> road graph</span><span class="badge"><b>3</b> modes</span></div>
 </div>
 
-<div class="live-lane"><span class="lbl">REAL-TIME PATH</span><span class="pill">ULIP APIs · FASTag · FOIS rakes · Vahan · e-way bill</span><span class="pill">LDB container tracking</span><span class="pill">NTDR (ITLA)</span><span class="pill">CEA daily coal</span><span style="margin-left:auto">same interfaces as public releases · labelled replay until access is granted</span></div>
+<div class="live-lane"><span class="lbl">REAL-TIME PATH</span><span class="pill">ULIP APIs · FASTag · FOIS rakes · Vahan · e-way bill</span><span class="pill">LDB container tracking</span><span class="pill">NTDR (ITLA)</span><span class="pill">CEA daily coal</span><span style="margin-left:auto">same interfaces as public releases · labelled synthetic feeds until access is granted</span></div>
 
 <div class="grid">
  <div class="col"><div class="sh"><div class="num">1</div><div class="st">Data input<small>three units, one store</small></div></div>
@@ -67,21 +67,21 @@ h1 em{color:var(--acc);font-style:italic}
   <div class="box"><b>Freshness monitor</b>Stale or due releases flagged</div>
  </div>
  <div class="arrow">→</div>
- <div class="col core"><div class="sh"><div class="num">3</div><div class="st">Virtual model<small>the freight system, constrained to published totals</small></div></div>
+ <div class="col core"><div class="sh"><div class="num">3</div><div class="st">Virtual model<small>the freight system, consistent with published totals</small></div></div>
   <div class="chain">
    <div class="box"><b>Demand · generation and attraction</b>Published state totals by commodity, rolled forward monthly; district shares from proxy mixtures, with ranges</div>
    <div class="box"><b>Distribution · origin × destination × commodity</b>3-D Furness balancing to all published margins; seed from last year or a gravity model with commodity trip lengths</div>
    <div class="box"><b>Mode choice</b>Observed road, rail and waterway tables in the base year; logit on generalised cost for scenarios</div>
-   <div class="box"><b>Route assignment</b>Stochastic shortest paths on the national road graph → loads on every link and toll plaza</div>
+   <div class="box"><b>Route assignment</b>Stochastic shortest paths on the national road graph → estimated loads on links and mapped toll plazas</div>
   </div>
-  <div class="box" style="margin-top:4px;background:#fff7f2"><b>Differentiable calibration (JAX)</b>Fits value-per-tonne and payloads jointly to ₹, vehicles and tonnes</div>
+  <div class="box" style="margin-top:4px;background:#fff7f2"><b>Differentiable calibration (JAX)</b>Differentiable reconciliation tested on synthetic data; real-data joint unit calibration in Stage 3</div>
  </div>
  <div class="arrow">→</div>
  <div class="col"><div class="sh"><div class="num">4</div><div class="st">Simulation and analytics<small>what if, what next, what's wrong</small></div></div>
   <div class="box"><b>Scenario engine</b>New corridor, logistics park, tariff, closure vs reference; Monte Carlo ranges</div>
   <div class="box"><b>Demand forecasting</b>Monthly roll-forward; forecasts issued before actuals, then scored</div>
-  <div class="box"><b>Optimisation</b>Rank rail-shift candidates, bottleneck links, MMLP and ICD sites</div>
-  <div class="box"><b>Modal shares and capacity</b>Mode share by state pair and commodity; link loads against corridor capacity</div>
+  <div class="box"><b>Optimisation</b>Rank rail-shift candidates, high-load links, MMLP and ICD sites (Stage 3)</div>
+  <div class="box"><b>Modal shares and capacity</b>Estimated mode share by state pair and commodity; link loads; capacity assessment in Stage 3</div>
   <div class="box live"><b>Corridor monitor</b>Live counts vs expected flows → deviation alerts</div>
  </div>
  <div class="arrow">→</div>
@@ -89,13 +89,13 @@ h1 em{color:var(--acc);font-style:italic}
   <div class="box"><b>Corridor planner</b>Offline scenario app with exports</div>
   <div class="box"><b>AI analyst</b>Plain-language answers from PRAVAH outputs only, with source and range</div>
   <div class="box"><b>Appraisal packs and alerts</b>OD tables with ranges · Visum / CUBE export</div>
-  <div class="users"><b>ITLA · DPIIT</b> ₹500 cr+ appraisals<br><b>Railways · DFCCIL</b> cargo to target<br><b>MoPSW · IWAI</b> coastal, waterway shift<br><b>States</b> plans without new surveys</div>
+  <div class="users"><b>ITLA · DPIIT</b> ₹500 cr+ appraisals<br><b>Railways · DFCCIL</b> cargo to target<br><b>MoPSW · IWAI</b> coastal, waterway shift<br><b>States</b> plans with less new survey work</div>
  </div>
 </div>
 
 <div class="loop">
  <div class="lp"><div class="ic">↺</div><div><b>Stays in sync with reality.</b> Every release and live feed is compared with what the model expected; forecasts are scored when actuals arrive and the gaps feed the next calibration, monthly today and daily on ULIP and NTDR feeds.</div></div>
- <div class="lp ev"><div class="ic">✓</div><div><b>Evidence gate: 25 held-out checks, one command.</b> Rail flows <span class="k">CPC 0.847</span> vs 0.678 gravity · road year-ahead <span class="k">0.944</span> vs 0.870 · monthly error <span class="k">3.0%</span> vs 9.0%</div></div>
+ <div class="lp ev"><div class="ic">✓</div><div><b>Evidence gate: 25 steps, 71 gated checks, one command.</b> Road table rebuilt from last year's pattern + published totals <span class="k">CPC 0.944</span> vs 0.870 gravity · rail commodity detail <span class="k">0.833</span> vs 0.678 · monthly error (median) <span class="k">3.0%</span> vs 9.0%</div></div>
 </div>
 <div class="legend"><span><span class="sw" style="background:#fbe9e0;border:1px solid #c2410c"></span>core freight model</span><span><span class="sw" style="background:#dff3ef;border:1px dashed #5eb8a9"></span>real-time path</span><span><span class="sw" style="background:#fff;border:1px solid #d9d5cc"></span>component</span><span style="margin-left:auto">Open source (Apache-2.0) · github.com/jayanarayanmenonnettath2024aids/PRAVAH</span></div>
 </body></html>

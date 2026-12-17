@@ -10,7 +10,7 @@ India measures freight in three different ways: e-way bills record value in rupe
 
 Today it runs on public releases. The institutions that would deploy it (GSTN, NPCI/IHMCL, CRIS FOIS through ULIP, and the National Transport Data Repository under ITLA) already hold the same streams in real time, and PRAVAH's inputs are designed to take those feeds once connected. Until then the real-time path is shown only on **labelled synthetic** ULIP-style feeds.
 
-**Why PRAVAH.** PRAVAH is a national freight model: it estimates what moves between places, by which mode and route, and tests projects against a baseline. What sets it apart is the foundation. It audits India's official freight releases against each other and reconciles them before modelling, so its flows never contradict published totals, and every number ships with a held-out check. Its reconciled totals can also anchor other freight models.
+**Why PRAVAH.** PRAVAH is a national freight model: it estimates what moves between places, by which mode and route, and tests projects against a baseline. What sets it apart is the foundation. It audits India's official freight releases against each other and reconciles them before modelling, so its flows stay consistent with published totals (every adjustment logged), and every headline number ships with a gated check. Its reconciled totals can also anchor other freight models.
 
 Each result below carries one of three labels: **REAL** (public data, held out), **SYNTHETIC** (known-truth test) or **SCENARIO** (assumed parameters).
 
@@ -20,11 +20,11 @@ Every number comes from a file in `outputs/` written by the gated evidence run o
 
 | Claim | Value | Label | File | Re-run |
 |---|---|---|---|---|
-| Rail state×state×commodity recovery, FY2024-25 (1,049.5 Mt): PRAVAH vs World Bank-style gravity | CPC **0.8468** vs 0.6783 | REAL | `outputs/rail_recovery.json` | `python -m pravah.experiments.rail_recovery rail` |
-| Road back-test FY23→FY24, held out: last-year structure vs gravity, published totals | CPC **0.9437** vs 0.8703 | REAL | `outputs/evidence_full.json` (E1/E9) | `python -m pravah.experiments.road_backtest` |
+| Rail commodity detail of every state pair, FY2024-25 inter-state table (1,049.5 Mt), rebuilt from published pair and state totals: PRAVAH 3-D Furness (uniform seed) vs proportional split vs World Bank-style gravity. Reconstruction comparison; the methods receive different totals. E5 (0.8468) uses target-derived trip lengths and is a reference only | CPC **0.8326** vs 0.6977 vs 0.6783 | REAL | `outputs/rail_recovery.json` | `python -m pravah.experiments.rail_recovery rail` |
+| Road state-pair table FY2023-24 rebuilt from FY2022-23 structure and FY2023-24 published state totals, vs gravity with the same totals | CPC **0.9437** vs 0.8703 | REAL | `outputs/evidence_full.json` (E1/E9) | `python -m pravah.experiments.road_backtest` |
 | Cross-source audit: DGCI&S vs GSTN, clean states, FY23 outgoing | log correlation **0.9996**; 2 flagged inter-state cells hold 76.9% of matched value | REAL | `outputs/ledger_audit.json`, `outputs/road_backtest.json` | `python -m pravah.experiments.ledger_audit` |
 | FY2023-24 road cube: inter-state value booked to "Other Territory" | **29.5%**; pair matrix ₹103.53 vs state totals ₹104.29 lakh crore | REAL | `outputs/road_cube_summary.json` | `python -m pravah.experiments.road_cube` |
-| Monthly roll-forward of state e-way bill value, 1 month ahead (outgoing) | WAPE **0.0303** vs 0.0898 same-month-last-year | REAL | `outputs/monthly_rollforward.json` | `python -m pravah.experiments.monthly_rollforward` |
+| Monthly roll-forward of state e-way bill value, 1 month ahead (outgoing), median over 43 monthly backtests | WAPE **0.0303** vs 0.0898 same-month-last-year | REAL | `outputs/monthly_rollforward.json` | `python -m pravah.experiments.monthly_rollforward` |
 | Coal cross-check: DGCI&S rail vs Ministry of Coal despatch | pair-share CPC **0.7577** | REAL | `outputs/evidence_full.json` (E19) | `python -m pravah.experiments.coal_crosscheck` |
 | District rail OD, held-out states | CPC **0.2078** (population-share baseline 0.049; ceiling with true district totals 0.4677) | REAL | `outputs/evidence_full.json` (E17) | `python -m pravah.experiments.rail_district_test` |
 | Route assignment vs FASTag heavy trucks, held-out plazas | log correlation **0.2924** (93 of 142 sites with positive load) | REAL | `outputs/evidence_full.json` (E18) | `python -m pravah.experiments.road_assignment` |
@@ -65,7 +65,7 @@ The code is Apache-2.0. Raw data is **not** in this repository. `data/MANIFEST.c
 ## Limitations
 
 - Road flows are in ₹ (e-way bill value), rail and river in tonnes, plazas in vehicles. Converting between them needs value-per-tonne and load assumptions, which are kept explicit and never mixed silently.
-- 29.5% of FY2023-24 inter-state e-way bill value has no destination state ("Other Territory"). The cube carries it as a separate zone rather than spreading it.
+- 29.5% of FY2023-24 inter-state e-way bill value is booked to "Other Territory" at origin or destination. The cube carries it as a separate zone rather than spreading it.
 - 35% of plazas (by count) are not yet located.
 - A fresh clone was tested on a clean Linux machine on 16 Dec 2026: `uv sync --locked` takes about 30 s and the data-free tests pass; tests that read the raw snapshot skip with a message until `../data/raw` is in place. The full evidence run on a fresh machine still needs the raw data.
 

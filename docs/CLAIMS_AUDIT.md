@@ -4,6 +4,9 @@ Checked on 16 Dec 2026 against `outputs/` produced by the gated evidence run of 
 
 Labels: **REAL** = public data, held out · **SYNTHETIC** = known-truth test · **SCENARIO** = assumed parameters.
 
+
+**Update, 17 Dec 2026.** Headline wording revised after an external review: the rail headline is now E3 (3-D Furness, uniform seed) CPC 0.8326 vs 0.6977 proportional split and 0.6783 gravity, because E5 (0.8468) uses trip lengths derived from the target table. The road result (0.9437) is described as a reconstruction from FY23 structure and FY24 published totals, not a year-ahead forecast. 29.5% "Other Territory" refers to flows with that category at origin or destination. Rows 1-2 below are kept as the original audit record.
+
 | # | Claim in the form | Value in outputs | Source (file → key) | Label | Status |
 |---|---|---|---|---|---|
 | 1 | Rail cube held-out CPC: PRAVAH 0.847 vs World Bank-style gravity 0.678 | 0.8468 vs 0.6783 | `outputs/rail_recovery.json` → `results["E5 3-D Furness, gravity seed (commodity TLD)"].CPC`, `results["E1 gravity (O_k,I_k) + aggregate TLD"].CPC`; gated in `evidence_full.json` step E3 | REAL | MATCH |
